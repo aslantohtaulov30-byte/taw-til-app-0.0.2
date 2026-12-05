@@ -1,0 +1,17 @@
+{
+  "name": "Тау Тил — Къарачай-Малкъар",
+  "short_name": "Тау Тил",
+  "description": "Бесплатное приложение для изучения карачаево-балкарского языка и культуры Тау Адет",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0F1B22",
+  "theme_color": "#14533C",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

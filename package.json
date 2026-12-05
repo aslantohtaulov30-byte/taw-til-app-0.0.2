@@ -1,0 +1,30 @@
+{
+  "name": "taw-til-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Тау Тил — бесплатное приложение для изучения карачаево-балкарского языка и культуры Тау Адет (карачаевский и балкарский диалекты)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173",
+    "manifest:audio": "node scripts/build_manifest.mjs",
+    "cap:sync": "npm run build && npx cap sync android",
+    "cap:android": "npm run build && npx cap sync android && npx cap open android"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/cli": "^6.2.0",
+    "@capacitor/core": "^6.2.0",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}

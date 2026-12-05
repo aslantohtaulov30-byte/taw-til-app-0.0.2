@@ -1,0 +1,117 @@
+name: Generate Audio MP3s (Fish Audio or Free Edge TTS)
+
+on:
+  workflow_dispatch:
+    inputs:
+      engine:
+        description: 'Движок озвучки: fish (Fish Audio с вашим ключом/голосом) или edge (бесплатно для всех 1 247 файлов)'
+        required: true
+        default: 'fish'
+        type: choice
+        options:
+          - fish
+          - edge
+      dialect:
+        description: 'Какой диалект озвучить'
+        required: true
+        default: 'all'
+        type: choice
+        options:
+          - all
+          - karachay
+          - balkar
+      category:
+        description: 'Раздел для озвучки'
+        required: true
+        default: 'all'
+        type: choice
+        options:
+          - all
+          - vocab
+          - alphabet
+          - audio_course
+          - culture
+      model:
+        description: 'Модель Fish Audio (только для engine=fish)'
+        required: true
+        default: 's3-pro'
+        type: choice
+        options:
+          - s3-pro
+          - s3-pro-free
+      edge_voice:
+        description: 'Голос Edge TTS (только для engine=edge)'
+        required: true
+        default: 'ru-RU-DmitryNeural'
+        type: choice
+        options:
+          - ru-RU-DmitryNeural
+          - ru-RU-SvetlanaNeural
+      phonetic:
+        description: 'Адаптировать диграфы (къ/гъ/нъ/нг -> к/г/н)'
+        required: true
+        default: true
+        type: boolean
+      overwrite:
+        description: 'Перезаписать уже существующие MP3 (включайте при смене голоса)'
+        required: true
+        default: false
+        type: boolean
+      limit:
+        description: 'Лимит файлов за запуск (0 = все оставшиеся, напр. 20 для теста)'
+        required: true
+        default: '0'
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  generate-audio:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install edge-tts (if engine=edge)
+        if: inputs.engine == 'edge'
+        run: pip install --no-cache-dir edge-tts
+
+      - name: Run audio generator
+        env:
+          FISH_API_KEY: ${{ secrets.FISH_API_KEY }}
+          FISH_VOICE_ID: ${{ secrets.FISH_VOICE_ID }}
+        run: |
+          FLAGS=""
+          if [ "${{ inputs.phonetic }}" = "true" ]; then
+            FLAGS="$FLAGS --phonetic"
+          fi
+          if [ "${{ inputs.overwrite }}" = "true" ]; then
+            FLAGS="$FLAGS --overwrite"
+          fi
+          python3 scripts/generate_audio_fish.py \
+            --engine "${{ inputs.engine }}" \
+            --dialect "${{ inputs.dialect }}" \
+            --category "${{ inputs.category }}" \
+            --model "${{ inputs.model }}" \
+            --edge-voice "${{ inputs.edge_voice }}" \
+            --limit "${{ inputs.limit }}" \
+            $FLAGS
+
+      - name: Commit generated MP3 files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add public/audio
+          if git diff --staged --quiet; then
+            echo "Новых аудиофайлов нет"
+          else
+            git commit -m "Add MP3 voiceovers (${{ inputs.engine }})"
+            git push
+          fi

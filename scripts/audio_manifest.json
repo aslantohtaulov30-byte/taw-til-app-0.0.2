@@ -1,0 +1,6656 @@
+[
+  {
+    "id": "u1_salam",
+    "category": "vocab",
+    "karachay": "Салам алейкум!",
+    "balkar": "Салам алейкум!"
+  },
+  {
+    "id": "u1_aleykum",
+    "category": "vocab",
+    "karachay": "Алейкум салам!",
+    "balkar": "Алейкум салам!"
+  },
+  {
+    "id": "u1_ertten",
+    "category": "vocab",
+    "karachay": "Эрттен ахшы болсун!",
+    "balkar": "Эрттен ахшы болсун!"
+  },
+  {
+    "id": "u1_kyun",
+    "category": "vocab",
+    "karachay": "Кюн ахшы болсун!",
+    "balkar": "Кюн ахшы болсун!"
+  },
+  {
+    "id": "u1_ingir",
+    "category": "vocab",
+    "karachay": "Ингир ахшы болсун!",
+    "balkar": "Ингир ахшы болсун!"
+  },
+  {
+    "id": "u1_keche",
+    "category": "vocab",
+    "karachay": "Кече ахшы болсун!",
+    "balkar": "Кече ахшы болсун!"
+  },
+  {
+    "id": "u1_qalaysa",
+    "category": "vocab",
+    "karachay": "Къалайса?",
+    "balkar": "Къалайса?"
+  },
+  {
+    "id": "u1_qalaysyz",
+    "category": "vocab",
+    "karachay": "Къалайсыз?",
+    "balkar": "Къалайсыз?"
+  },
+  {
+    "id": "u1_igime",
+    "category": "vocab",
+    "karachay": "Игиме, сау бол!",
+    "balkar": "Игиме, сау бол!"
+  },
+  {
+    "id": "u1_igibiz",
+    "category": "vocab",
+    "karachay": "Игибиз, сау болугъуз!",
+    "balkar": "Игибиз, сау болугъуз!"
+  },
+  {
+    "id": "u1_sawbol",
+    "category": "vocab",
+    "karachay": "Сау болугъуз!",
+    "balkar": "Сау болугъуз!"
+  },
+  {
+    "id": "u1_saw_bol",
+    "category": "vocab",
+    "karachay": "Сау бол!",
+    "balkar": "Сау бол!"
+  },
+  {
+    "id": "u1_sawkel",
+    "category": "vocab",
+    "karachay": "Сау келигиз!",
+    "balkar": "Сау келигиз!"
+  },
+  {
+    "id": "u1_xoshkel",
+    "category": "vocab",
+    "karachay": "Хош келигиз!",
+    "balkar": "Хош келигиз!"
+  },
+  {
+    "id": "u1_sawqal",
+    "category": "vocab",
+    "karachay": "Сау къалыгъыз!",
+    "balkar": "Сау къалыгъыз!"
+  },
+  {
+    "id": "u1_sawbar",
+    "category": "vocab",
+    "karachay": "Сау барыгъыз!",
+    "balkar": "Сау барыгъыз!"
+  },
+  {
+    "id": "u1_kechigiz",
+    "category": "vocab",
+    "karachay": "Кечигиз!",
+    "balkar": "Кечигиз!"
+  },
+  {
+    "id": "u1_ayib_etme",
+    "category": "vocab",
+    "karachay": "Айыб этмегиз!",
+    "balkar": "Айыб этмегиз!"
+  },
+  {
+    "id": "u1_xow",
+    "category": "vocab",
+    "karachay": "Хо, алайды",
+    "balkar": "Хау, алайды"
+  },
+  {
+    "id": "u1_oghay",
+    "category": "vocab",
+    "karachay": "Огъай, тюлдю",
+    "balkar": "Угъай, тюйюлдю"
+  },
+  {
+    "id": "u1_razymа",
+    "category": "vocab",
+    "karachay": "Мен разыма",
+    "balkar": "Мен разыма"
+  },
+  {
+    "id": "u1_tilek",
+    "category": "vocab",
+    "karachay": "Тилейме",
+    "balkar": "Тилейме"
+  },
+  {
+    "id": "u1_tamaşa",
+    "category": "vocab",
+    "karachay": "Бек ариу!",
+    "balkar": "Бек ариу!"
+  },
+  {
+    "id": "u1_körüshkünchü",
+    "category": "vocab",
+    "karachay": "Кёрюшгюнчю!",
+    "balkar": "Кёрюшгюнчю!"
+  },
+  {
+    "id": "u1_alla_buirsa",
+    "category": "vocab",
+    "karachay": "Аллах буюрса",
+    "balkar": "Аллах буюрса"
+  },
+  {
+    "id": "u1_aman_bol",
+    "category": "vocab",
+    "karachay": "Аман болма!",
+    "balkar": "Аман болма!"
+  },
+  {
+    "id": "u1_jashaw",
+    "category": "vocab",
+    "karachay": "Кёб джаша!",
+    "balkar": "Кёб жаша!"
+  },
+  {
+    "id": "u1_qonaq_bol",
+    "category": "vocab",
+    "karachay": "Къонакъ болугъуз!",
+    "balkar": "Къонакъ болугъуз!"
+  },
+  {
+    "id": "u2_men",
+    "category": "vocab",
+    "karachay": "мен",
+    "balkar": "мен"
+  },
+  {
+    "id": "u2_sen",
+    "category": "vocab",
+    "karachay": "сен",
+    "balkar": "сен"
+  },
+  {
+    "id": "u2_ol",
+    "category": "vocab",
+    "karachay": "ол",
+    "balkar": "ол"
+  },
+  {
+    "id": "u2_biz",
+    "category": "vocab",
+    "karachay": "биз",
+    "balkar": "биз"
+  },
+  {
+    "id": "u2_siz",
+    "category": "vocab",
+    "karachay": "сиз",
+    "balkar": "сиз"
+  },
+  {
+    "id": "u2_ala",
+    "category": "vocab",
+    "karachay": "ала",
+    "balkar": "ала"
+  },
+  {
+    "id": "u2_bu",
+    "category": "vocab",
+    "karachay": "бу",
+    "balkar": "бу"
+  },
+  {
+    "id": "u2_bula",
+    "category": "vocab",
+    "karachay": "була",
+    "balkar": "була"
+  },
+  {
+    "id": "u2_ol_one",
+    "category": "vocab",
+    "karachay": "ала (ола)",
+    "balkar": "ала (ола)"
+  },
+  {
+    "id": "u2_kim",
+    "category": "vocab",
+    "karachay": "ким?",
+    "balkar": "ким?"
+  },
+  {
+    "id": "u2_ne",
+    "category": "vocab",
+    "karachay": "не?",
+    "balkar": "не?"
+  },
+  {
+    "id": "u2_qaysy",
+    "category": "vocab",
+    "karachay": "къайсы?",
+    "balkar": "къайсы?"
+  },
+  {
+    "id": "u2_nellay",
+    "category": "vocab",
+    "karachay": "неллай?",
+    "balkar": "къаллай?"
+  },
+  {
+    "id": "u2_qayda",
+    "category": "vocab",
+    "karachay": "къайда?",
+    "balkar": "къайда?"
+  },
+  {
+    "id": "u2_qayry",
+    "category": "vocab",
+    "karachay": "къайры?",
+    "balkar": "къайры?"
+  },
+  {
+    "id": "u2_qaydan",
+    "category": "vocab",
+    "karachay": "къайдан?",
+    "balkar": "къайдан?"
+  },
+  {
+    "id": "u2_qachan",
+    "category": "vocab",
+    "karachay": "къачан?",
+    "balkar": "къачан?"
+  },
+  {
+    "id": "u2_nek",
+    "category": "vocab",
+    "karachay": "нек?",
+    "balkar": "нек?"
+  },
+  {
+    "id": "u2_qalay",
+    "category": "vocab",
+    "karachay": "къалай?",
+    "balkar": "къалай?"
+  },
+  {
+    "id": "u2_menim",
+    "category": "vocab",
+    "karachay": "мени",
+    "balkar": "мени"
+  },
+  {
+    "id": "u2_senin",
+    "category": "vocab",
+    "karachay": "сени",
+    "balkar": "сени"
+  },
+  {
+    "id": "u2_kesim",
+    "category": "vocab",
+    "karachay": "кесим",
+    "balkar": "кесим"
+  },
+  {
+    "id": "u2_har",
+    "category": "vocab",
+    "karachay": "хар",
+    "balkar": "хар"
+  },
+  {
+    "id": "u2_birew",
+    "category": "vocab",
+    "karachay": "биреу",
+    "balkar": "биреу"
+  },
+  {
+    "id": "u2_hich",
+    "category": "vocab",
+    "karachay": "хич",
+    "balkar": "хич"
+  },
+  {
+    "id": "u2_juq",
+    "category": "vocab",
+    "karachay": "джукъ",
+    "balkar": "жукъ"
+  },
+  {
+    "id": "u2_bylay",
+    "category": "vocab",
+    "karachay": "былай",
+    "balkar": "былай"
+  },
+  {
+    "id": "u2_alay",
+    "category": "vocab",
+    "karachay": "алай",
+    "balkar": "алай"
+  },
+  {
+    "id": "u2_mynda",
+    "category": "vocab",
+    "karachay": "мында",
+    "balkar": "мында"
+  },
+  {
+    "id": "u2_anda",
+    "category": "vocab",
+    "karachay": "анда",
+    "balkar": "анда"
+  },
+  {
+    "id": "u2_bar",
+    "category": "vocab",
+    "karachay": "барды",
+    "balkar": "барды"
+  },
+  {
+    "id": "u2_joq",
+    "category": "vocab",
+    "karachay": "джокъду",
+    "balkar": "жокъду"
+  },
+  {
+    "id": "u2_at_question",
+    "category": "vocab",
+    "karachay": "Сени атынг къалайды?",
+    "balkar": "Сени атынг къалайды?"
+  },
+  {
+    "id": "u2_my_name",
+    "category": "vocab",
+    "karachay": "Мени атым ... ды",
+    "balkar": "Мени атым ... ды"
+  },
+  {
+    "id": "u2_where_from",
+    "category": "vocab",
+    "karachay": "Сен къайданса?",
+    "balkar": "Сен къайданса?"
+  },
+  {
+    "id": "u2_glad_see",
+    "category": "vocab",
+    "karachay": "Сени кёргениме бек къууандым!",
+    "balkar": "Сени кёргениме бек къууандым!"
+  },
+  {
+    "id": "u2_tawlu",
+    "category": "vocab",
+    "karachay": "Мен таулума",
+    "balkar": "Мен таулума"
+  },
+  {
+    "id": "u2_language",
+    "category": "vocab",
+    "karachay": "Мен къарачай-малкъар тилни юйренеме",
+    "balkar": "Мен къарачай-малкъар тилни юйренеме"
+  },
+  {
+    "id": "u2_at",
+    "category": "vocab",
+    "karachay": "ат",
+    "balkar": "ат"
+  },
+  {
+    "id": "u2_tukhum",
+    "category": "vocab",
+    "karachay": "тукъум",
+    "balkar": "тукъум"
+  },
+  {
+    "id": "u2_jash_age",
+    "category": "vocab",
+    "karachay": "Сен ненча джылдаса?",
+    "balkar": "Сен ненча жылдаса?"
+  },
+  {
+    "id": "u2_bla",
+    "category": "vocab",
+    "karachay": "бла",
+    "balkar": "бла"
+  },
+  {
+    "id": "u3_yuydegi",
+    "category": "vocab",
+    "karachay": "юйдеги",
+    "balkar": "юйдеги"
+  },
+  {
+    "id": "u3_ana",
+    "category": "vocab",
+    "karachay": "ана",
+    "balkar": "ана"
+  },
+  {
+    "id": "u3_ata",
+    "category": "vocab",
+    "karachay": "ата",
+    "balkar": "ата"
+  },
+  {
+    "id": "u3_qarnash",
+    "category": "vocab",
+    "karachay": "къарнаш",
+    "balkar": "къарындаш"
+  },
+  {
+    "id": "u3_egech",
+    "category": "vocab",
+    "karachay": "эгеч",
+    "balkar": "эгеч"
+  },
+  {
+    "id": "u3_qart_ata",
+    "category": "vocab",
+    "karachay": "къарт ата (аппа)",
+    "balkar": "къарт ата (аппа)"
+  },
+  {
+    "id": "u3_qart_ana",
+    "category": "vocab",
+    "karachay": "къарт ана (амма)",
+    "balkar": "къарт ана (амма)"
+  },
+  {
+    "id": "u3_dzhash",
+    "category": "vocab",
+    "karachay": "джаш",
+    "balkar": "жаш"
+  },
+  {
+    "id": "u3_qyz",
+    "category": "vocab",
+    "karachay": "къыз",
+    "balkar": "къыз"
+  },
+  {
+    "id": "u3_sabiy",
+    "category": "vocab",
+    "karachay": "сабий",
+    "balkar": "сабий"
+  },
+  {
+    "id": "u3_dzuwuq",
+    "category": "vocab",
+    "karachay": "джууукъ",
+    "balkar": "жууукъ"
+  },
+  {
+    "id": "u3_yuy",
+    "category": "vocab",
+    "karachay": "юй",
+    "balkar": "юй"
+  },
+  {
+    "id": "u3_ata_ana",
+    "category": "vocab",
+    "karachay": "ата-ана",
+    "balkar": "ата-ана"
+  },
+  {
+    "id": "u3_adam",
+    "category": "vocab",
+    "karachay": "адам",
+    "balkar": "адам"
+  },
+  {
+    "id": "u3_er_kishi",
+    "category": "vocab",
+    "karachay": "эр киши",
+    "balkar": "эр киши"
+  },
+  {
+    "id": "u3_tishiryw",
+    "category": "vocab",
+    "karachay": "тиширыу",
+    "balkar": "тиширыу"
+  },
+  {
+    "id": "u3_yuy_biyche",
+    "category": "vocab",
+    "karachay": "юй бийче",
+    "balkar": "юй бийче"
+  },
+  {
+    "id": "u3_bash_iyesi",
+    "category": "vocab",
+    "karachay": "баш иеси",
+    "balkar": "баш иеси"
+  },
+  {
+    "id": "u3_tuwghan",
+    "category": "vocab",
+    "karachay": "туугъан",
+    "balkar": "туугъан"
+  },
+  {
+    "id": "u3_egiz",
+    "category": "vocab",
+    "karachay": "эгиз",
+    "balkar": "эгиз"
+  },
+  {
+    "id": "u3_kelin",
+    "category": "vocab",
+    "karachay": "келин",
+    "balkar": "келин"
+  },
+  {
+    "id": "u3_kyuew",
+    "category": "vocab",
+    "karachay": "кюеу",
+    "balkar": "кюеу"
+  },
+  {
+    "id": "u3_qayin_ata",
+    "category": "vocab",
+    "karachay": "къайын ата",
+    "balkar": "къайын ата"
+  },
+  {
+    "id": "u3_qayin_ana",
+    "category": "vocab",
+    "karachay": "къайын ана",
+    "balkar": "къайын ана"
+  },
+  {
+    "id": "u3_qayin",
+    "category": "vocab",
+    "karachay": "къайын",
+    "balkar": "къайын"
+  },
+  {
+    "id": "u3_jezde",
+    "category": "vocab",
+    "karachay": "джезде",
+    "balkar": "жезде"
+  },
+  {
+    "id": "u3_ingi",
+    "category": "vocab",
+    "karachay": "инги",
+    "balkar": "инги"
+  },
+  {
+    "id": "u3_baldyz",
+    "category": "vocab",
+    "karachay": "балдыз",
+    "balkar": "балдыз"
+  },
+  {
+    "id": "u3_baja",
+    "category": "vocab",
+    "karachay": "баджа",
+    "balkar": "бажа"
+  },
+  {
+    "id": "u3_teng",
+    "category": "vocab",
+    "karachay": "тенг",
+    "balkar": "тенг"
+  },
+  {
+    "id": "u3_nyoger",
+    "category": "vocab",
+    "karachay": "нёгер",
+    "balkar": "нёгер"
+  },
+  {
+    "id": "u3_qonshu",
+    "category": "vocab",
+    "karachay": "къоншу",
+    "balkar": "къоншу"
+  },
+  {
+    "id": "u3_uluy",
+    "category": "vocab",
+    "karachay": "уллу къарнаш",
+    "balkar": "уллу къарнаш"
+  },
+  {
+    "id": "u3_tamada_fam",
+    "category": "vocab",
+    "karachay": "аба",
+    "balkar": "аба"
+  },
+  {
+    "id": "u3_eme",
+    "category": "vocab",
+    "karachay": "эме",
+    "balkar": "эме"
+  },
+  {
+    "id": "u3_bala",
+    "category": "vocab",
+    "karachay": "бала",
+    "balkar": "бала"
+  },
+  {
+    "id": "u3_tyungyuch",
+    "category": "vocab",
+    "karachay": "тюнгюч",
+    "balkar": "тюнгюч"
+  },
+  {
+    "id": "u3_torun",
+    "category": "vocab",
+    "karachay": "туудакъ",
+    "balkar": "туудакъ"
+  },
+  {
+    "id": "u3_nesil",
+    "category": "vocab",
+    "karachay": "несил",
+    "balkar": "несил"
+  },
+  {
+    "id": "u3_toy",
+    "category": "vocab",
+    "karachay": "той",
+    "balkar": "той"
+  },
+  {
+    "id": "u3_yuy_qururgha",
+    "category": "vocab",
+    "karachay": "юйленирге",
+    "balkar": "юйленирге"
+  },
+  {
+    "id": "u3_tuwargha",
+    "category": "vocab",
+    "karachay": "тууаргъа",
+    "balkar": "тууаргъа"
+  },
+  {
+    "id": "u4_nol",
+    "category": "vocab",
+    "karachay": "ноль",
+    "balkar": "ноль"
+  },
+  {
+    "id": "u4_bir",
+    "category": "vocab",
+    "karachay": "бир",
+    "balkar": "бир"
+  },
+  {
+    "id": "u4_eki",
+    "category": "vocab",
+    "karachay": "эки",
+    "balkar": "эки"
+  },
+  {
+    "id": "u4_yuch",
+    "category": "vocab",
+    "karachay": "юч",
+    "balkar": "юч"
+  },
+  {
+    "id": "u4_tyort",
+    "category": "vocab",
+    "karachay": "тёрт",
+    "balkar": "тёрт"
+  },
+  {
+    "id": "u4_besh",
+    "category": "vocab",
+    "karachay": "беш",
+    "balkar": "беш"
+  },
+  {
+    "id": "u4_alty",
+    "category": "vocab",
+    "karachay": "алты",
+    "balkar": "алты"
+  },
+  {
+    "id": "u4_dzheti",
+    "category": "vocab",
+    "karachay": "джети",
+    "balkar": "жети"
+  },
+  {
+    "id": "u4_segiz",
+    "category": "vocab",
+    "karachay": "сегиз",
+    "balkar": "сегиз"
+  },
+  {
+    "id": "u4_toguz",
+    "category": "vocab",
+    "karachay": "тогъуз",
+    "balkar": "тогъуз"
+  },
+  {
+    "id": "u4_on",
+    "category": "vocab",
+    "karachay": "он",
+    "balkar": "он"
+  },
+  {
+    "id": "u4_onbir",
+    "category": "vocab",
+    "karachay": "онбир",
+    "balkar": "онбир"
+  },
+  {
+    "id": "u4_oneki",
+    "category": "vocab",
+    "karachay": "онэки",
+    "balkar": "онэки"
+  },
+  {
+    "id": "u4_onbesh",
+    "category": "vocab",
+    "karachay": "онбеш",
+    "balkar": "онбеш"
+  },
+  {
+    "id": "u4_dzhyyyrma",
+    "category": "vocab",
+    "karachay": "джыйырма",
+    "balkar": "жыйырма"
+  },
+  {
+    "id": "u4_otuz",
+    "category": "vocab",
+    "karachay": "отуз",
+    "balkar": "отуз"
+  },
+  {
+    "id": "u4_qyrq",
+    "category": "vocab",
+    "karachay": "къыркъ",
+    "balkar": "къыркъ"
+  },
+  {
+    "id": "u4_elli",
+    "category": "vocab",
+    "karachay": "элли",
+    "balkar": "элли"
+  },
+  {
+    "id": "u4_altmysh",
+    "category": "vocab",
+    "karachay": "алтмыш",
+    "balkar": "алтмыш"
+  },
+  {
+    "id": "u4_dzhetmish",
+    "category": "vocab",
+    "karachay": "джетмиш",
+    "balkar": "жетмиш"
+  },
+  {
+    "id": "u4_seksen",
+    "category": "vocab",
+    "karachay": "сексен",
+    "balkar": "сексен"
+  },
+  {
+    "id": "u4_toqsan",
+    "category": "vocab",
+    "karachay": "токъсан",
+    "balkar": "токъсан"
+  },
+  {
+    "id": "u4_dzhyuz",
+    "category": "vocab",
+    "karachay": "джюз",
+    "balkar": "жюз"
+  },
+  {
+    "id": "u4_ming",
+    "category": "vocab",
+    "karachay": "минг",
+    "balkar": "минг"
+  },
+  {
+    "id": "u4_birinchi",
+    "category": "vocab",
+    "karachay": "биринчи",
+    "balkar": "биринчи"
+  },
+  {
+    "id": "u4_ekinchi",
+    "category": "vocab",
+    "karachay": "экинчи",
+    "balkar": "экинчи"
+  },
+  {
+    "id": "u4_yuchyunchyu",
+    "category": "vocab",
+    "karachay": "ючюнчю",
+    "balkar": "ючюнчю"
+  },
+  {
+    "id": "u4_nencha",
+    "category": "vocab",
+    "karachay": "Ненча?",
+    "balkar": "Ненча?"
+  },
+  {
+    "id": "u4_jarym",
+    "category": "vocab",
+    "karachay": "джарым",
+    "balkar": "жарым"
+  },
+  {
+    "id": "u4_cherek",
+    "category": "vocab",
+    "karachay": "черек",
+    "balkar": "черек"
+  },
+  {
+    "id": "u4_kyob",
+    "category": "vocab",
+    "karachay": "кёб",
+    "balkar": "кёб"
+  },
+  {
+    "id": "u4_az",
+    "category": "vocab",
+    "karachay": "аз",
+    "balkar": "аз"
+  },
+  {
+    "id": "u4_biraz",
+    "category": "vocab",
+    "karachay": "бираз",
+    "balkar": "бираз"
+  },
+  {
+    "id": "u4_byutew",
+    "category": "vocab",
+    "karachay": "бютеу",
+    "balkar": "бютеу"
+  },
+  {
+    "id": "u4_artyk",
+    "category": "vocab",
+    "karachay": "артыкъ",
+    "balkar": "артыкъ"
+  },
+  {
+    "id": "u4_san",
+    "category": "vocab",
+    "karachay": "сан",
+    "balkar": "сан"
+  },
+  {
+    "id": "u4_sanargha",
+    "category": "vocab",
+    "karachay": "санаргъа",
+    "balkar": "санаргъа"
+  },
+  {
+    "id": "u4_kere",
+    "category": "vocab",
+    "karachay": "кере",
+    "balkar": "кере"
+  },
+  {
+    "id": "u5_qonaq",
+    "category": "vocab",
+    "karachay": "къонакъ",
+    "balkar": "къонакъ"
+  },
+  {
+    "id": "u5_ash",
+    "category": "vocab",
+    "karachay": "аш",
+    "balkar": "аш"
+  },
+  {
+    "id": "u5_xychin",
+    "category": "vocab",
+    "karachay": "хычин",
+    "balkar": "хычин"
+  },
+  {
+    "id": "u5_ayran",
+    "category": "vocab",
+    "karachay": "айран",
+    "balkar": "айран"
+  },
+  {
+    "id": "u5_gyrdzhyn",
+    "category": "vocab",
+    "karachay": "гырджын",
+    "balkar": "гыржын"
+  },
+  {
+    "id": "u5_et",
+    "category": "vocab",
+    "karachay": "эт",
+    "balkar": "эт"
+  },
+  {
+    "id": "u5_suw",
+    "category": "vocab",
+    "karachay": "суу",
+    "balkar": "суу"
+  },
+  {
+    "id": "u5_chay",
+    "category": "vocab",
+    "karachay": "чай",
+    "balkar": "чай"
+  },
+  {
+    "id": "u5_bal",
+    "category": "vocab",
+    "karachay": "бал",
+    "balkar": "бал"
+  },
+  {
+    "id": "u5_bishi",
+    "category": "vocab",
+    "karachay": "бышлакъ",
+    "balkar": "бышлакъ"
+  },
+  {
+    "id": "u5_syut",
+    "category": "vocab",
+    "karachay": "сют",
+    "balkar": "сют"
+  },
+  {
+    "id": "u5_jaw",
+    "category": "vocab",
+    "karachay": "джау",
+    "balkar": "жау"
+  },
+  {
+    "id": "u5_qaymaq",
+    "category": "vocab",
+    "karachay": "къаймакъ",
+    "balkar": "къаймакъ"
+  },
+  {
+    "id": "u5_tuz",
+    "category": "vocab",
+    "karachay": "туз",
+    "balkar": "туз"
+  },
+  {
+    "id": "u5_sheker",
+    "category": "vocab",
+    "karachay": "шекер",
+    "balkar": "шекер"
+  },
+  {
+    "id": "u5_un",
+    "category": "vocab",
+    "karachay": "ун",
+    "balkar": "ун"
+  },
+  {
+    "id": "u5_shorpa",
+    "category": "vocab",
+    "karachay": "шорпа",
+    "balkar": "шорпа"
+  },
+  {
+    "id": "u5_shishlik",
+    "category": "vocab",
+    "karachay": "шишлик",
+    "balkar": "шишлик"
+  },
+  {
+    "id": "u5_loqum",
+    "category": "vocab",
+    "karachay": "локъум",
+    "balkar": "локъум"
+  },
+  {
+    "id": "u5_boza",
+    "category": "vocab",
+    "karachay": "боза",
+    "balkar": "боза"
+  },
+  {
+    "id": "u5_jemish",
+    "category": "vocab",
+    "karachay": "джемиш",
+    "balkar": "жемиш"
+  },
+  {
+    "id": "u5_alma",
+    "category": "vocab",
+    "karachay": "алма",
+    "balkar": "алма"
+  },
+  {
+    "id": "u5_kertyme",
+    "category": "vocab",
+    "karachay": "кертме",
+    "balkar": "кертме"
+  },
+  {
+    "id": "u5_jyuzjum",
+    "category": "vocab",
+    "karachay": "джюзюм",
+    "balkar": "жюзюм"
+  },
+  {
+    "id": "u5_baliy",
+    "category": "vocab",
+    "karachay": "балий",
+    "balkar": "балий"
+  },
+  {
+    "id": "u5_qarpyz",
+    "category": "vocab",
+    "karachay": "къарпыз",
+    "balkar": "къарпыз"
+  },
+  {
+    "id": "u5_gardosh",
+    "category": "vocab",
+    "karachay": "гардош",
+    "balkar": "картуф"
+  },
+  {
+    "id": "u5_soghan",
+    "category": "vocab",
+    "karachay": "согъан",
+    "balkar": "согъан"
+  },
+  {
+    "id": "u5_sarysmaq",
+    "category": "vocab",
+    "karachay": "сарысмакъ",
+    "balkar": "сарысмакъ"
+  },
+  {
+    "id": "u5_chugyundyur",
+    "category": "vocab",
+    "karachay": "чюгюндюр",
+    "balkar": "чюгюндюр"
+  },
+  {
+    "id": "u5_qappaq",
+    "category": "vocab",
+    "karachay": "къаппакъ",
+    "balkar": "къаппакъ"
+  },
+  {
+    "id": "u5_jumurtha",
+    "category": "vocab",
+    "karachay": "джумуртха",
+    "balkar": "жумуртха"
+  },
+  {
+    "id": "u5_chabaq",
+    "category": "vocab",
+    "karachay": "чабакъ",
+    "balkar": "чабакъ"
+  },
+  {
+    "id": "u5_chiy",
+    "category": "vocab",
+    "karachay": "чий",
+    "balkar": "чий"
+  },
+  {
+    "id": "u5_byshghan",
+    "category": "vocab",
+    "karachay": "бышгъан",
+    "balkar": "бышгъан"
+  },
+  {
+    "id": "u5_achy",
+    "category": "vocab",
+    "karachay": "ачы",
+    "balkar": "ачы"
+  },
+  {
+    "id": "u5_tuzlu",
+    "category": "vocab",
+    "karachay": "тузлу",
+    "balkar": "тузлу"
+  },
+  {
+    "id": "u5_tatly_adj",
+    "category": "vocab",
+    "karachay": "татлы",
+    "balkar": "татлы"
+  },
+  {
+    "id": "u5_qashyq",
+    "category": "vocab",
+    "karachay": "къашыкъ",
+    "balkar": "къашыкъ"
+  },
+  {
+    "id": "u5_bichaq",
+    "category": "vocab",
+    "karachay": "бичакъ",
+    "balkar": "бичакъ"
+  },
+  {
+    "id": "u5_ayaq_cup",
+    "category": "vocab",
+    "karachay": "аякъ",
+    "balkar": "аякъ"
+  },
+  {
+    "id": "u5_tabaq",
+    "category": "vocab",
+    "karachay": "табакъ",
+    "balkar": "табакъ"
+  },
+  {
+    "id": "u5_qazan",
+    "category": "vocab",
+    "karachay": "къазан",
+    "balkar": "къазан"
+  },
+  {
+    "id": "u5_shaynek",
+    "category": "vocab",
+    "karachay": "шайнек",
+    "balkar": "шайнек"
+  },
+  {
+    "id": "u5_tepsi",
+    "category": "vocab",
+    "karachay": "тепси",
+    "balkar": "тепси"
+  },
+  {
+    "id": "u5_ach",
+    "category": "vocab",
+    "karachay": "ач",
+    "balkar": "ач"
+  },
+  {
+    "id": "u5_toq",
+    "category": "vocab",
+    "karachay": "токъ",
+    "balkar": "токъ"
+  },
+  {
+    "id": "u5_suwsaghan",
+    "category": "vocab",
+    "karachay": "суусагъан",
+    "balkar": "суусагъан"
+  },
+  {
+    "id": "u5_azik",
+    "category": "vocab",
+    "karachay": "азыкъ",
+    "balkar": "азыкъ"
+  },
+  {
+    "id": "u5_qymys",
+    "category": "vocab",
+    "karachay": "къымыз",
+    "balkar": "къымыз"
+  },
+  {
+    "id": "u5_qoz",
+    "category": "vocab",
+    "karachay": "къоз",
+    "balkar": "къоз"
+  },
+  {
+    "id": "u5_tatly",
+    "category": "vocab",
+    "karachay": "Аш татлы болсун!",
+    "balkar": "Аш татлы болсун!"
+  },
+  {
+    "id": "u5_halal",
+    "category": "vocab",
+    "karachay": "Халал болсун!",
+    "balkar": "Халал болсун!"
+  },
+  {
+    "id": "u6_otow",
+    "category": "vocab",
+    "karachay": "отоу",
+    "balkar": "отоу"
+  },
+  {
+    "id": "u6_eshik",
+    "category": "vocab",
+    "karachay": "эшик",
+    "balkar": "эшик"
+  },
+  {
+    "id": "u6_tereze",
+    "category": "vocab",
+    "karachay": "терезе",
+    "balkar": "терезе"
+  },
+  {
+    "id": "u6_basryq",
+    "category": "vocab",
+    "karachay": "басырыкъ",
+    "balkar": "басырыкъ"
+  },
+  {
+    "id": "u6_tyub",
+    "category": "vocab",
+    "karachay": "тюб",
+    "balkar": "тюб"
+  },
+  {
+    "id": "u6_qabyrgha_wall",
+    "category": "vocab",
+    "karachay": "къабыргъа",
+    "balkar": "къабыргъа"
+  },
+  {
+    "id": "u6_ojaq",
+    "category": "vocab",
+    "karachay": "оджакъ",
+    "balkar": "ожакъ"
+  },
+  {
+    "id": "u6_pech",
+    "category": "vocab",
+    "karachay": "печ",
+    "balkar": "печ"
+  },
+  {
+    "id": "u6_arbaz",
+    "category": "vocab",
+    "karachay": "арбаз",
+    "balkar": "арбаз"
+  },
+  {
+    "id": "u6_bachha",
+    "category": "vocab",
+    "karachay": "бачха",
+    "balkar": "бачха"
+  },
+  {
+    "id": "u6_orunduq",
+    "category": "vocab",
+    "karachay": "орундукъ",
+    "balkar": "орундукъ"
+  },
+  {
+    "id": "u6_shindik",
+    "category": "vocab",
+    "karachay": "шиндик",
+    "balkar": "шиндик"
+  },
+  {
+    "id": "u6_stol",
+    "category": "vocab",
+    "karachay": "стол",
+    "balkar": "стол"
+  },
+  {
+    "id": "u6_tyoshek",
+    "category": "vocab",
+    "karachay": "тёшек",
+    "balkar": "тёшек"
+  },
+  {
+    "id": "u6_jastyq",
+    "category": "vocab",
+    "karachay": "джастыкъ",
+    "balkar": "жастыкъ"
+  },
+  {
+    "id": "u6_juwurghan",
+    "category": "vocab",
+    "karachay": "джууургъан",
+    "balkar": "жууургъан"
+  },
+  {
+    "id": "u6_kiyiz",
+    "category": "vocab",
+    "karachay": "кийиз",
+    "balkar": "кийиз"
+  },
+  {
+    "id": "u6_kyuzgyu",
+    "category": "vocab",
+    "karachay": "кюзгю",
+    "balkar": "кюзгю"
+  },
+  {
+    "id": "u6_chyragh",
+    "category": "vocab",
+    "karachay": "чырагъ",
+    "balkar": "чырагъ"
+  },
+  {
+    "id": "u6_kubyur",
+    "category": "vocab",
+    "karachay": "кубюр",
+    "balkar": "кубюр"
+  },
+  {
+    "id": "u6_achhych",
+    "category": "vocab",
+    "karachay": "ачхыч",
+    "balkar": "ачхыч"
+  },
+  {
+    "id": "u6_kyulyut",
+    "category": "vocab",
+    "karachay": "кюлют",
+    "balkar": "кюлют"
+  },
+  {
+    "id": "u6_balta",
+    "category": "vocab",
+    "karachay": "балта",
+    "balkar": "балта"
+  },
+  {
+    "id": "u6_chyogyuch",
+    "category": "vocab",
+    "karachay": "чёгюч",
+    "balkar": "чёгюч"
+  },
+  {
+    "id": "u6_bychhy",
+    "category": "vocab",
+    "karachay": "бычхы",
+    "balkar": "бычхы"
+  },
+  {
+    "id": "u6_kyurek",
+    "category": "vocab",
+    "karachay": "кюрек",
+    "balkar": "кюрек"
+  },
+  {
+    "id": "u6_chalqy",
+    "category": "vocab",
+    "karachay": "чалкъы",
+    "balkar": "чалкъы"
+  },
+  {
+    "id": "u6_oraq",
+    "category": "vocab",
+    "karachay": "оракъ",
+    "balkar": "оракъ"
+  },
+  {
+    "id": "u6_iyne",
+    "category": "vocab",
+    "karachay": "ийне",
+    "balkar": "ийне"
+  },
+  {
+    "id": "u6_jip",
+    "category": "vocab",
+    "karachay": "джип",
+    "balkar": "жип"
+  },
+  {
+    "id": "u6_arqu",
+    "category": "vocab",
+    "karachay": "аркъан",
+    "balkar": "аркъан"
+  },
+  {
+    "id": "u6_chelek",
+    "category": "vocab",
+    "karachay": "челек",
+    "balkar": "челек"
+  },
+  {
+    "id": "u6_qapchyq",
+    "category": "vocab",
+    "karachay": "къапчыкъ",
+    "balkar": "къапчыкъ"
+  },
+  {
+    "id": "u6_qanggha",
+    "category": "vocab",
+    "karachay": "къанга",
+    "balkar": "къанга"
+  },
+  {
+    "id": "u6_tuyr",
+    "category": "vocab",
+    "karachay": "темир",
+    "balkar": "темир"
+  },
+  {
+    "id": "u6_chuy",
+    "category": "vocab",
+    "karachay": "чюй",
+    "balkar": "чюй"
+  },
+  {
+    "id": "u6_otun",
+    "category": "vocab",
+    "karachay": "отун",
+    "balkar": "отун"
+  },
+  {
+    "id": "u6_sabyn",
+    "category": "vocab",
+    "karachay": "сапын",
+    "balkar": "сапын"
+  },
+  {
+    "id": "u6_syupyrgyuch",
+    "category": "vocab",
+    "karachay": "сюпюргюч",
+    "balkar": "сюпюргюч"
+  },
+  {
+    "id": "u6_qururgha",
+    "category": "vocab",
+    "karachay": "къурургъа",
+    "balkar": "къурургъа"
+  },
+  {
+    "id": "u6_aq",
+    "category": "vocab",
+    "karachay": "акъ",
+    "balkar": "акъ"
+  },
+  {
+    "id": "u6_qara",
+    "category": "vocab",
+    "karachay": "къара",
+    "balkar": "къара"
+  },
+  {
+    "id": "u6_qyzyl",
+    "category": "vocab",
+    "karachay": "къызыл",
+    "balkar": "къызыл"
+  },
+  {
+    "id": "u6_kyok",
+    "category": "vocab",
+    "karachay": "кёк",
+    "balkar": "кёк"
+  },
+  {
+    "id": "u6_dzhashil",
+    "category": "vocab",
+    "karachay": "джашил",
+    "balkar": "жашил"
+  },
+  {
+    "id": "u6_sary",
+    "category": "vocab",
+    "karachay": "сары",
+    "balkar": "сары"
+  },
+  {
+    "id": "u6_mor",
+    "category": "vocab",
+    "karachay": "мор",
+    "balkar": "мор"
+  },
+  {
+    "id": "u6_boz",
+    "category": "vocab",
+    "karachay": "боз",
+    "balkar": "боз"
+  },
+  {
+    "id": "u6_kyul_betli",
+    "category": "vocab",
+    "karachay": "кюл бетли",
+    "balkar": "кюл бетли"
+  },
+  {
+    "id": "u6_al",
+    "category": "vocab",
+    "karachay": "ал",
+    "balkar": "ал"
+  },
+  {
+    "id": "u6_qap_qara",
+    "category": "vocab",
+    "karachay": "къап-къара",
+    "balkar": "къап-къара"
+  },
+  {
+    "id": "u6_ap_aq",
+    "category": "vocab",
+    "karachay": "ап-акъ",
+    "balkar": "ап-акъ"
+  },
+  {
+    "id": "u6_ullu",
+    "category": "vocab",
+    "karachay": "уллу",
+    "balkar": "уллу"
+  },
+  {
+    "id": "u6_gitche",
+    "category": "vocab",
+    "karachay": "гитче",
+    "balkar": "гитче"
+  },
+  {
+    "id": "u6_ariw",
+    "category": "vocab",
+    "karachay": "ариу",
+    "balkar": "ариу"
+  },
+  {
+    "id": "u6_bek_axshy",
+    "category": "vocab",
+    "karachay": "бек ахшы",
+    "balkar": "бек ахшы"
+  },
+  {
+    "id": "u6_ahshy",
+    "category": "vocab",
+    "karachay": "ахшы",
+    "balkar": "ахшы"
+  },
+  {
+    "id": "u6_aman",
+    "category": "vocab",
+    "karachay": "аман",
+    "balkar": "аман"
+  },
+  {
+    "id": "u6_igi",
+    "category": "vocab",
+    "karachay": "иги",
+    "balkar": "иги"
+  },
+  {
+    "id": "u6_uzun",
+    "category": "vocab",
+    "karachay": "узун",
+    "balkar": "узун"
+  },
+  {
+    "id": "u6_qysha",
+    "category": "vocab",
+    "karachay": "къысха",
+    "balkar": "къысха"
+  },
+  {
+    "id": "u6_keng",
+    "category": "vocab",
+    "karachay": "кенг",
+    "balkar": "кенг"
+  },
+  {
+    "id": "u6_tar",
+    "category": "vocab",
+    "karachay": "тар",
+    "balkar": "тар"
+  },
+  {
+    "id": "u6_miyik",
+    "category": "vocab",
+    "karachay": "мийик",
+    "balkar": "мийик"
+  },
+  {
+    "id": "u6_alasha",
+    "category": "vocab",
+    "karachay": "алаша",
+    "balkar": "алаша"
+  },
+  {
+    "id": "u6_teren",
+    "category": "vocab",
+    "karachay": "терен",
+    "balkar": "терен"
+  },
+  {
+    "id": "u6_say",
+    "category": "vocab",
+    "karachay": "сай",
+    "balkar": "сай"
+  },
+  {
+    "id": "u6_awur",
+    "category": "vocab",
+    "karachay": "ауур",
+    "balkar": "ауур"
+  },
+  {
+    "id": "u6_jengil",
+    "category": "vocab",
+    "karachay": "дженгил",
+    "balkar": "женгил"
+  },
+  {
+    "id": "u6_qaty",
+    "category": "vocab",
+    "karachay": "къаты",
+    "balkar": "къаты"
+  },
+  {
+    "id": "u6_jumushaq",
+    "category": "vocab",
+    "karachay": "джумушакъ",
+    "balkar": "жумушакъ"
+  },
+  {
+    "id": "u6_issi",
+    "category": "vocab",
+    "karachay": "исси",
+    "balkar": "исси"
+  },
+  {
+    "id": "u6_jyly",
+    "category": "vocab",
+    "karachay": "джылы",
+    "balkar": "жылы"
+  },
+  {
+    "id": "u6_suwuq",
+    "category": "vocab",
+    "karachay": "сууукъ",
+    "balkar": "сууукъ"
+  },
+  {
+    "id": "u6_taza",
+    "category": "vocab",
+    "karachay": "таза",
+    "balkar": "таза"
+  },
+  {
+    "id": "u6_kirli",
+    "category": "vocab",
+    "karachay": "кирли",
+    "balkar": "кирли"
+  },
+  {
+    "id": "u6_jangy",
+    "category": "vocab",
+    "karachay": "джангы",
+    "balkar": "жангы"
+  },
+  {
+    "id": "u6_eski",
+    "category": "vocab",
+    "karachay": "эски",
+    "balkar": "эски"
+  },
+  {
+    "id": "u6_qart",
+    "category": "vocab",
+    "karachay": "къарт",
+    "balkar": "къарт"
+  },
+  {
+    "id": "u6_jash_adj",
+    "category": "vocab",
+    "karachay": "джаш (адъ.)",
+    "balkar": "жаш (адъ.)"
+  },
+  {
+    "id": "u6_kyuchlyu",
+    "category": "vocab",
+    "karachay": "кючлю",
+    "balkar": "кючлю"
+  },
+  {
+    "id": "u6_qarywsuz",
+    "category": "vocab",
+    "karachay": "къарыусуз",
+    "balkar": "къарыусуз"
+  },
+  {
+    "id": "u6_jaryq_adj",
+    "category": "vocab",
+    "karachay": "джарыкъ",
+    "balkar": "жарыкъ"
+  },
+  {
+    "id": "u6_qarangy",
+    "category": "vocab",
+    "karachay": "къарангы",
+    "balkar": "къарангы"
+  },
+  {
+    "id": "u6_tyuz",
+    "category": "vocab",
+    "karachay": "тюз",
+    "balkar": "тюз"
+  },
+  {
+    "id": "u6_qiyiq",
+    "category": "vocab",
+    "karachay": "къыйыкъ",
+    "balkar": "къыйыкъ"
+  },
+  {
+    "id": "u6_tolu",
+    "category": "vocab",
+    "karachay": "толу",
+    "balkar": "толу"
+  },
+  {
+    "id": "u6_bosh",
+    "category": "vocab",
+    "karachay": "бош",
+    "balkar": "бош"
+  },
+  {
+    "id": "u7_taw",
+    "category": "vocab",
+    "karachay": "тау",
+    "balkar": "тау"
+  },
+  {
+    "id": "u7_mingi_taw",
+    "category": "vocab",
+    "karachay": "Минги Тау",
+    "balkar": "Минги Тау"
+  },
+  {
+    "id": "u7_yozen",
+    "category": "vocab",
+    "karachay": "ёзен",
+    "balkar": "ёзен"
+  },
+  {
+    "id": "u7_aghach",
+    "category": "vocab",
+    "karachay": "агъач",
+    "balkar": "агъач"
+  },
+  {
+    "id": "u7_qar",
+    "category": "vocab",
+    "karachay": "къар",
+    "balkar": "къар"
+  },
+  {
+    "id": "u7_dzhel",
+    "category": "vocab",
+    "karachay": "джел",
+    "balkar": "жел"
+  },
+  {
+    "id": "u7_dzhangur",
+    "category": "vocab",
+    "karachay": "джангур",
+    "balkar": "жангур"
+  },
+  {
+    "id": "u7_dzhulduz",
+    "category": "vocab",
+    "karachay": "джулдуз",
+    "balkar": "жулдуз"
+  },
+  {
+    "id": "u7_at",
+    "category": "vocab",
+    "karachay": "ат",
+    "balkar": "ат"
+  },
+  {
+    "id": "u7_dzhol_bolsun",
+    "category": "vocab",
+    "karachay": "Джол болсун!",
+    "balkar": "Жол болсун!"
+  },
+  {
+    "id": "u7_kyun_sun",
+    "category": "vocab",
+    "karachay": "кюн",
+    "balkar": "кюн"
+  },
+  {
+    "id": "u7_ay_moon",
+    "category": "vocab",
+    "karachay": "ай",
+    "balkar": "ай"
+  },
+  {
+    "id": "u7_jer",
+    "category": "vocab",
+    "karachay": "джер",
+    "balkar": "жер"
+  },
+  {
+    "id": "u7_dunya",
+    "category": "vocab",
+    "karachay": "дуния",
+    "balkar": "дуния"
+  },
+  {
+    "id": "u7_tash",
+    "category": "vocab",
+    "karachay": "таш",
+    "balkar": "таш"
+  },
+  {
+    "id": "u7_qaya",
+    "category": "vocab",
+    "karachay": "къая",
+    "balkar": "къая"
+  },
+  {
+    "id": "u7_qum",
+    "category": "vocab",
+    "karachay": "къум",
+    "balkar": "къум"
+  },
+  {
+    "id": "u7_topraq",
+    "category": "vocab",
+    "karachay": "топракъ",
+    "balkar": "топракъ"
+  },
+  {
+    "id": "u7_buz",
+    "category": "vocab",
+    "karachay": "буз",
+    "balkar": "буз"
+  },
+  {
+    "id": "u7_qraw",
+    "category": "vocab",
+    "karachay": "кърау",
+    "balkar": "кърау"
+  },
+  {
+    "id": "u7_bulut",
+    "category": "vocab",
+    "karachay": "булут",
+    "balkar": "булут"
+  },
+  {
+    "id": "u7_tuman",
+    "category": "vocab",
+    "karachay": "туман",
+    "balkar": "туман"
+  },
+  {
+    "id": "u7_boran",
+    "category": "vocab",
+    "karachay": "боран",
+    "balkar": "боран"
+  },
+  {
+    "id": "u7_shybyla",
+    "category": "vocab",
+    "karachay": "шыбыла",
+    "balkar": "шыбыла"
+  },
+  {
+    "id": "u7_kyok_kyukyurew",
+    "category": "vocab",
+    "karachay": "кёк кюкюреу",
+    "balkar": "кёк кюкюреу"
+  },
+  {
+    "id": "u7_cherek",
+    "category": "vocab",
+    "karachay": "черек",
+    "balkar": "черек"
+  },
+  {
+    "id": "u7_kyol",
+    "category": "vocab",
+    "karachay": "кёл",
+    "balkar": "кёл"
+  },
+  {
+    "id": "u7_tengiz",
+    "category": "vocab",
+    "karachay": "тенгиз",
+    "balkar": "тенгиз"
+  },
+  {
+    "id": "u7_bulaq",
+    "category": "vocab",
+    "karachay": "булакъ",
+    "balkar": "булакъ"
+  },
+  {
+    "id": "u7_shawdan",
+    "category": "vocab",
+    "karachay": "шаудан",
+    "balkar": "шаудан"
+  },
+  {
+    "id": "u7_cheget",
+    "category": "vocab",
+    "karachay": "чегет",
+    "balkar": "чегет"
+  },
+  {
+    "id": "u7_jazy",
+    "category": "vocab",
+    "karachay": "джазы",
+    "balkar": "жазы"
+  },
+  {
+    "id": "u7_ot_fire",
+    "category": "vocab",
+    "karachay": "от",
+    "balkar": "от"
+  },
+  {
+    "id": "u7_tyutyun",
+    "category": "vocab",
+    "karachay": "тютюн",
+    "balkar": "тютюн"
+  },
+  {
+    "id": "u7_kyul",
+    "category": "vocab",
+    "karachay": "кюл",
+    "balkar": "кюл"
+  },
+  {
+    "id": "u7_hawa",
+    "category": "vocab",
+    "karachay": "хауа",
+    "balkar": "хауа"
+  },
+  {
+    "id": "u7_shimal",
+    "category": "vocab",
+    "karachay": "шимал",
+    "balkar": "шимал"
+  },
+  {
+    "id": "u7_qybyla",
+    "category": "vocab",
+    "karachay": "къыбыла",
+    "balkar": "къыбыла"
+  },
+  {
+    "id": "u7_kyunchyghysh",
+    "category": "vocab",
+    "karachay": "кюнчыгъыш",
+    "balkar": "кюнчыгъыш"
+  },
+  {
+    "id": "u7_kyunbatysh",
+    "category": "vocab",
+    "karachay": "кюнбатыш",
+    "balkar": "кюнбатыш"
+  },
+  {
+    "id": "u7_tabighat",
+    "category": "vocab",
+    "karachay": "табигъат",
+    "balkar": "табигъат"
+  },
+  {
+    "id": "u7_otqushan",
+    "category": "vocab",
+    "karachay": "откъусхан",
+    "balkar": "откъусхан"
+  },
+  {
+    "id": "u7_ayaz",
+    "category": "vocab",
+    "karachay": "аяз",
+    "balkar": "аяз"
+  },
+  {
+    "id": "u7_jawargha",
+    "category": "vocab",
+    "karachay": "джауаргъа",
+    "balkar": "жауаргъа"
+  },
+  {
+    "id": "u9_bash",
+    "category": "vocab",
+    "karachay": "баш",
+    "balkar": "баш"
+  },
+  {
+    "id": "u9_chach",
+    "category": "vocab",
+    "karachay": "чач",
+    "balkar": "чач"
+  },
+  {
+    "id": "u9_bet",
+    "category": "vocab",
+    "karachay": "бет",
+    "balkar": "бет"
+  },
+  {
+    "id": "u9_mangylay",
+    "category": "vocab",
+    "karachay": "мангылай",
+    "balkar": "мангылай"
+  },
+  {
+    "id": "u9_kyoz",
+    "category": "vocab",
+    "karachay": "кёз",
+    "balkar": "кёз"
+  },
+  {
+    "id": "u9_qash",
+    "category": "vocab",
+    "karachay": "къаш",
+    "balkar": "къаш"
+  },
+  {
+    "id": "u9_kirpik",
+    "category": "vocab",
+    "karachay": "кирпик",
+    "balkar": "кирпик"
+  },
+  {
+    "id": "u9_qulaq",
+    "category": "vocab",
+    "karachay": "къулакъ",
+    "balkar": "къулакъ"
+  },
+  {
+    "id": "u9_burun",
+    "category": "vocab",
+    "karachay": "бурун",
+    "balkar": "бурун"
+  },
+  {
+    "id": "u9_awuz",
+    "category": "vocab",
+    "karachay": "аууз",
+    "balkar": "аууз"
+  },
+  {
+    "id": "u9_erin",
+    "category": "vocab",
+    "karachay": "эрин",
+    "balkar": "эрин"
+  },
+  {
+    "id": "u9_til",
+    "category": "vocab",
+    "karachay": "тил",
+    "balkar": "тил"
+  },
+  {
+    "id": "u9_tish",
+    "category": "vocab",
+    "karachay": "тиш",
+    "balkar": "тиш"
+  },
+  {
+    "id": "u9_saqal",
+    "category": "vocab",
+    "karachay": "сакъал",
+    "balkar": "сакъал"
+  },
+  {
+    "id": "u9_myyyq",
+    "category": "vocab",
+    "karachay": "мыйыкъ",
+    "balkar": "мыйыкъ"
+  },
+  {
+    "id": "u9_boyun",
+    "category": "vocab",
+    "karachay": "боюн",
+    "balkar": "боюн"
+  },
+  {
+    "id": "u9_inbash",
+    "category": "vocab",
+    "karachay": "инбаш",
+    "balkar": "инбаш"
+  },
+  {
+    "id": "u9_qol",
+    "category": "vocab",
+    "karachay": "къол",
+    "balkar": "къол"
+  },
+  {
+    "id": "u9_bilek",
+    "category": "vocab",
+    "karachay": "билек",
+    "balkar": "билек"
+  },
+  {
+    "id": "u9_barmaq",
+    "category": "vocab",
+    "karachay": "бармакъ",
+    "balkar": "бармакъ"
+  },
+  {
+    "id": "u9_tyrnaq",
+    "category": "vocab",
+    "karachay": "тырнакъ",
+    "balkar": "тырнакъ"
+  },
+  {
+    "id": "u9_kyokyurek",
+    "category": "vocab",
+    "karachay": "кёкюрек",
+    "balkar": "кёкюрек"
+  },
+  {
+    "id": "u9_qaryn",
+    "category": "vocab",
+    "karachay": "къарын",
+    "balkar": "къарын"
+  },
+  {
+    "id": "u9_arqa",
+    "category": "vocab",
+    "karachay": "аркъа",
+    "balkar": "аркъа"
+  },
+  {
+    "id": "u9_but",
+    "category": "vocab",
+    "karachay": "бут",
+    "balkar": "бут"
+  },
+  {
+    "id": "u9_tobuq",
+    "category": "vocab",
+    "karachay": "тобукъ",
+    "balkar": "тобукъ"
+  },
+  {
+    "id": "u9_ayaq_foot",
+    "category": "vocab",
+    "karachay": "аякъ (стопа)",
+    "balkar": "аякъ (стопа)"
+  },
+  {
+    "id": "u9_teri",
+    "category": "vocab",
+    "karachay": "тери",
+    "balkar": "тери"
+  },
+  {
+    "id": "u9_syuek",
+    "category": "vocab",
+    "karachay": "сюек",
+    "balkar": "сюек"
+  },
+  {
+    "id": "u9_qan",
+    "category": "vocab",
+    "karachay": "къан",
+    "balkar": "къан"
+  },
+  {
+    "id": "u9_tamyr_vein",
+    "category": "vocab",
+    "karachay": "тамыр",
+    "balkar": "тамыр"
+  },
+  {
+    "id": "u9_miyi",
+    "category": "vocab",
+    "karachay": "мыйы",
+    "balkar": "мыйы"
+  },
+  {
+    "id": "u9_syoz_breath",
+    "category": "vocab",
+    "karachay": "солугъ",
+    "balkar": "солугъ"
+  },
+  {
+    "id": "u9_sawluq",
+    "category": "vocab",
+    "karachay": "саулукъ",
+    "balkar": "саулукъ"
+  },
+  {
+    "id": "u9_awruw",
+    "category": "vocab",
+    "karachay": "ауруу",
+    "balkar": "ауруу"
+  },
+  {
+    "id": "u9_awrurgha",
+    "category": "vocab",
+    "karachay": "аурургъа",
+    "balkar": "аурургъа"
+  },
+  {
+    "id": "u9_darman",
+    "category": "vocab",
+    "karachay": "дарман",
+    "balkar": "дарман"
+  },
+  {
+    "id": "u9_jara",
+    "category": "vocab",
+    "karachay": "джара",
+    "balkar": "жара"
+  },
+  {
+    "id": "u9_jyutkyuryuw",
+    "category": "vocab",
+    "karachay": "джюткюрюу",
+    "balkar": "жюткюрюу"
+  },
+  {
+    "id": "u9_qyzıw",
+    "category": "vocab",
+    "karachay": "къызыу",
+    "balkar": "къызыу"
+  },
+  {
+    "id": "u9_baghargha",
+    "category": "vocab",
+    "karachay": "багъаргъа",
+    "balkar": "багъаргъа"
+  },
+  {
+    "id": "u9_baghywchu",
+    "category": "vocab",
+    "karachay": "багъыучу",
+    "balkar": "багъыучу"
+  },
+  {
+    "id": "u9_sappa_saw",
+    "category": "vocab",
+    "karachay": "саппа-сау",
+    "balkar": "саппа-сау"
+  },
+  {
+    "id": "u9_kyoz_jash",
+    "category": "vocab",
+    "karachay": "кёз джаш",
+    "balkar": "кёз жаш"
+  },
+  {
+    "id": "u9_jashaw_life",
+    "category": "vocab",
+    "karachay": "джашау",
+    "balkar": "жашау"
+  },
+  {
+    "id": "u9_tyur",
+    "category": "vocab",
+    "karachay": "тюрсюн",
+    "balkar": "тюрсюн"
+  },
+  {
+    "id": "u10_kiyim",
+    "category": "vocab",
+    "karachay": "кийим",
+    "balkar": "кийим"
+  },
+  {
+    "id": "u10_byork",
+    "category": "vocab",
+    "karachay": "бёрк",
+    "balkar": "бёрк"
+  },
+  {
+    "id": "u10_jawluq",
+    "category": "vocab",
+    "karachay": "джаулукъ",
+    "balkar": "жаулукъ"
+  },
+  {
+    "id": "u10_kyolek",
+    "category": "vocab",
+    "karachay": "кёлек",
+    "balkar": "кёлек"
+  },
+  {
+    "id": "u10_kyonchek",
+    "category": "vocab",
+    "karachay": "кёнчек",
+    "balkar": "кёнчек"
+  },
+  {
+    "id": "u10_chepken",
+    "category": "vocab",
+    "karachay": "чепкен",
+    "balkar": "чепкен"
+  },
+  {
+    "id": "u10_ton",
+    "category": "vocab",
+    "karachay": "тон",
+    "balkar": "тон"
+  },
+  {
+    "id": "u10_jamchy",
+    "category": "vocab",
+    "karachay": "джамчы",
+    "balkar": "жамчы"
+  },
+  {
+    "id": "u10_bashlyq",
+    "category": "vocab",
+    "karachay": "башлыкъ",
+    "balkar": "башлыкъ"
+  },
+  {
+    "id": "u10_belibaw",
+    "category": "vocab",
+    "karachay": "белибау",
+    "balkar": "белибау"
+  },
+  {
+    "id": "u10_churuq",
+    "category": "vocab",
+    "karachay": "чурукъ",
+    "balkar": "чурукъ"
+  },
+  {
+    "id": "u10_ettik",
+    "category": "vocab",
+    "karachay": "эттик",
+    "balkar": "эттик"
+  },
+  {
+    "id": "u10_chulghaw",
+    "category": "vocab",
+    "karachay": "чулгъау",
+    "balkar": "чулгъау"
+  },
+  {
+    "id": "u10_qolqap",
+    "category": "vocab",
+    "karachay": "къолкъап",
+    "balkar": "къолкъап"
+  },
+  {
+    "id": "u10_jyem",
+    "category": "vocab",
+    "karachay": "дженг",
+    "balkar": "женг"
+  },
+  {
+    "id": "u10_jeb",
+    "category": "vocab",
+    "karachay": "джеб",
+    "balkar": "жеб"
+  },
+  {
+    "id": "u10_tuyme",
+    "category": "vocab",
+    "karachay": "тюйме",
+    "balkar": "тюйме"
+  },
+  {
+    "id": "u10_kyozlyuk",
+    "category": "vocab",
+    "karachay": "кёзлюк",
+    "balkar": "кёзлюк"
+  },
+  {
+    "id": "u10_jyuzyuk",
+    "category": "vocab",
+    "karachay": "джюзюк",
+    "balkar": "жюзюк"
+  },
+  {
+    "id": "u10_syrgha",
+    "category": "vocab",
+    "karachay": "сыргъа",
+    "balkar": "сыргъа"
+  },
+  {
+    "id": "u10_jibek",
+    "category": "vocab",
+    "karachay": "джибек",
+    "balkar": "жибек"
+  },
+  {
+    "id": "u10_jyun",
+    "category": "vocab",
+    "karachay": "джюн",
+    "balkar": "жюн"
+  },
+  {
+    "id": "u10_mamuq",
+    "category": "vocab",
+    "karachay": "мамукъ",
+    "balkar": "мамукъ"
+  },
+  {
+    "id": "u10_kiyirge",
+    "category": "vocab",
+    "karachay": "кийирге",
+    "balkar": "кийирге"
+  },
+  {
+    "id": "u10_tesherge",
+    "category": "vocab",
+    "karachay": "тешерге",
+    "balkar": "тешерге"
+  },
+  {
+    "id": "u10_subay",
+    "category": "vocab",
+    "karachay": "субай",
+    "balkar": "субай"
+  },
+  {
+    "id": "u10_chal",
+    "category": "vocab",
+    "karachay": "чал",
+    "balkar": "чал"
+  },
+  {
+    "id": "u10_aryq",
+    "category": "vocab",
+    "karachay": "арыкъ",
+    "balkar": "арыкъ"
+  },
+  {
+    "id": "u10_semiz",
+    "category": "vocab",
+    "karachay": "семиз",
+    "balkar": "семиз"
+  },
+  {
+    "id": "u10_sarychach",
+    "category": "vocab",
+    "karachay": "сарычач",
+    "balkar": "сарычач"
+  },
+  {
+    "id": "u10_kuchlu_app",
+    "category": "vocab",
+    "karachay": "арыў (келбет)",
+    "balkar": "арыў (келбет)"
+  },
+  {
+    "id": "u10_kumaç",
+    "category": "vocab",
+    "karachay": "къумач",
+    "balkar": "къумач"
+  },
+  {
+    "id": "u11_januwar",
+    "category": "vocab",
+    "karachay": "джаныуар",
+    "balkar": "жаныуар"
+  },
+  {
+    "id": "u11_ayiw",
+    "category": "vocab",
+    "karachay": "айыу",
+    "balkar": "айыу"
+  },
+  {
+    "id": "u11_byoryu",
+    "category": "vocab",
+    "karachay": "бёрю",
+    "balkar": "бёрю"
+  },
+  {
+    "id": "u11_tyulkyu",
+    "category": "vocab",
+    "karachay": "тюлкю",
+    "balkar": "тюлкю"
+  },
+  {
+    "id": "u11_qoyan",
+    "category": "vocab",
+    "karachay": "къоян",
+    "balkar": "къоян"
+  },
+  {
+    "id": "u11_kiik",
+    "category": "vocab",
+    "karachay": "кийик",
+    "balkar": "кийик"
+  },
+  {
+    "id": "u11_jur",
+    "category": "vocab",
+    "karachay": "джур",
+    "balkar": "жур"
+  },
+  {
+    "id": "u11_arslan",
+    "category": "vocab",
+    "karachay": "арслан",
+    "balkar": "арслан"
+  },
+  {
+    "id": "u11_qaplan",
+    "category": "vocab",
+    "karachay": "къаплан",
+    "balkar": "къаплан"
+  },
+  {
+    "id": "u11_iynek",
+    "category": "vocab",
+    "karachay": "ийнек",
+    "balkar": "ийнек"
+  },
+  {
+    "id": "u11_buzow",
+    "category": "vocab",
+    "karachay": "бузоу",
+    "balkar": "бузоу"
+  },
+  {
+    "id": "u11_ogyuz",
+    "category": "vocab",
+    "karachay": "огъуз",
+    "balkar": "огъуз"
+  },
+  {
+    "id": "u11_qoy",
+    "category": "vocab",
+    "karachay": "къой",
+    "balkar": "къой"
+  },
+  {
+    "id": "u11_qozu",
+    "category": "vocab",
+    "karachay": "къозу",
+    "balkar": "къозу"
+  },
+  {
+    "id": "u11_echki",
+    "category": "vocab",
+    "karachay": "эчки",
+    "balkar": "эчки"
+  },
+  {
+    "id": "u11_teke",
+    "category": "vocab",
+    "karachay": "теке",
+    "balkar": "теке"
+  },
+  {
+    "id": "u11_ulaq",
+    "category": "vocab",
+    "karachay": "улакъ",
+    "balkar": "улакъ"
+  },
+  {
+    "id": "u11_it",
+    "category": "vocab",
+    "karachay": "ит",
+    "balkar": "ит"
+  },
+  {
+    "id": "u11_kishtik",
+    "category": "vocab",
+    "karachay": "киштик",
+    "balkar": "киштик"
+  },
+  {
+    "id": "u11_tychhan",
+    "category": "vocab",
+    "karachay": "тычхан",
+    "balkar": "тычхан"
+  },
+  {
+    "id": "u11_kirpi",
+    "category": "vocab",
+    "karachay": "кирпи",
+    "balkar": "кирпи"
+  },
+  {
+    "id": "u11_eshek",
+    "category": "vocab",
+    "karachay": "эшек",
+    "balkar": "эшек"
+  },
+  {
+    "id": "u11_qush",
+    "category": "vocab",
+    "karachay": "къуш",
+    "balkar": "къуш"
+  },
+  {
+    "id": "u11_qanatly",
+    "category": "vocab",
+    "karachay": "къанатлы",
+    "balkar": "къанатлы"
+  },
+  {
+    "id": "u11_bulbul",
+    "category": "vocab",
+    "karachay": "булбул",
+    "balkar": "булбул"
+  },
+  {
+    "id": "u11_qargha",
+    "category": "vocab",
+    "karachay": "къаргъа",
+    "balkar": "къаргъа"
+  },
+  {
+    "id": "u11_qarlyghach",
+    "category": "vocab",
+    "karachay": "къарлыгъач",
+    "balkar": "къарлыгъач"
+  },
+  {
+    "id": "u11_tawuq",
+    "category": "vocab",
+    "karachay": "тауукъ",
+    "balkar": "тауукъ"
+  },
+  {
+    "id": "u11_xoraz",
+    "category": "vocab",
+    "karachay": "хораз",
+    "balkar": "хораз"
+  },
+  {
+    "id": "u11_balapan_bird",
+    "category": "vocab",
+    "karachay": "джуджек",
+    "balkar": "жужек"
+  },
+  {
+    "id": "u11_qaz",
+    "category": "vocab",
+    "karachay": "къаз",
+    "balkar": "къаз"
+  },
+  {
+    "id": "u11_babush",
+    "category": "vocab",
+    "karachay": "бабуш",
+    "balkar": "бабуш"
+  },
+  {
+    "id": "u11_kyogyurchyun",
+    "category": "vocab",
+    "karachay": "кёгюрчюн",
+    "balkar": "кёгюрчюн"
+  },
+  {
+    "id": "u11_qanqaz",
+    "category": "vocab",
+    "karachay": "къанкъаз",
+    "balkar": "къанкъаз"
+  },
+  {
+    "id": "u11_jylan",
+    "category": "vocab",
+    "karachay": "джылан",
+    "balkar": "жылан"
+  },
+  {
+    "id": "u11_baqa",
+    "category": "vocab",
+    "karachay": "бакъа",
+    "balkar": "бакъа"
+  },
+  {
+    "id": "u11_chegirtge",
+    "category": "vocab",
+    "karachay": "чегиртге",
+    "balkar": "чегиртге"
+  },
+  {
+    "id": "u11_qumursha",
+    "category": "vocab",
+    "karachay": "къумурсха",
+    "balkar": "къумурсха"
+  },
+  {
+    "id": "u11_bal_chibin",
+    "category": "vocab",
+    "karachay": "бал чибин",
+    "balkar": "бал чибин"
+  },
+  {
+    "id": "u11_chibin",
+    "category": "vocab",
+    "karachay": "чибин",
+    "balkar": "чибин"
+  },
+  {
+    "id": "u11_gyobelek",
+    "category": "vocab",
+    "karachay": "гёбелек",
+    "balkar": "гёбелек"
+  },
+  {
+    "id": "u11_urghuy",
+    "category": "vocab",
+    "karachay": "ургъуй",
+    "balkar": "ургъуй"
+  },
+  {
+    "id": "u11_qanat",
+    "category": "vocab",
+    "karachay": "къанат",
+    "balkar": "къанат"
+  },
+  {
+    "id": "u11_muyuz",
+    "category": "vocab",
+    "karachay": "мюйюз",
+    "balkar": "мюйюз"
+  },
+  {
+    "id": "u12_arghymaq",
+    "category": "vocab",
+    "karachay": "аргъымакъ",
+    "balkar": "аргъымакъ"
+  },
+  {
+    "id": "u12_baytal",
+    "category": "vocab",
+    "karachay": "байтал",
+    "balkar": "байтал"
+  },
+  {
+    "id": "u12_ayghyr",
+    "category": "vocab",
+    "karachay": "айгъыр",
+    "balkar": "айгъыр"
+  },
+  {
+    "id": "u12_tay",
+    "category": "vocab",
+    "karachay": "тай",
+    "balkar": "тай"
+  },
+  {
+    "id": "u12_iyer",
+    "category": "vocab",
+    "karachay": "иер",
+    "balkar": "иер"
+  },
+  {
+    "id": "u12_jyugen",
+    "category": "vocab",
+    "karachay": "джюген",
+    "balkar": "жюген"
+  },
+  {
+    "id": "u12_yuzenggi",
+    "category": "vocab",
+    "karachay": "юзэнгги",
+    "balkar": "юзэнгги"
+  },
+  {
+    "id": "u12_qamchy",
+    "category": "vocab",
+    "karachay": "къамчи",
+    "balkar": "къамчи"
+  },
+  {
+    "id": "u12_jal",
+    "category": "vocab",
+    "karachay": "джал",
+    "balkar": "жал"
+  },
+  {
+    "id": "u12_quyruq",
+    "category": "vocab",
+    "karachay": "къуйрукъ",
+    "balkar": "къуйрукъ"
+  },
+  {
+    "id": "u12_tuyaq",
+    "category": "vocab",
+    "karachay": "туякъ",
+    "balkar": "туякъ"
+  },
+  {
+    "id": "u12_mal",
+    "category": "vocab",
+    "karachay": "мал",
+    "balkar": "мал"
+  },
+  {
+    "id": "u12_syuryuw",
+    "category": "vocab",
+    "karachay": "сюрюу",
+    "balkar": "сюрюу"
+  },
+  {
+    "id": "u12_kyutyuwchyu",
+    "category": "vocab",
+    "karachay": "кютюучю",
+    "balkar": "кютюучю"
+  },
+  {
+    "id": "u12_jaylyq",
+    "category": "vocab",
+    "karachay": "джайлыкъ",
+    "balkar": "жайлыкъ"
+  },
+  {
+    "id": "u12_qyshlaw",
+    "category": "vocab",
+    "karachay": "къышлау",
+    "balkar": "къышлау"
+  },
+  {
+    "id": "u12_otlaw",
+    "category": "vocab",
+    "karachay": "отлау",
+    "balkar": "отлау"
+  },
+  {
+    "id": "u12_saqman",
+    "category": "vocab",
+    "karachay": "сакъман",
+    "balkar": "сакъман"
+  },
+  {
+    "id": "u12_terek",
+    "category": "vocab",
+    "karachay": "терек",
+    "balkar": "терек"
+  },
+  {
+    "id": "u12_butaq",
+    "category": "vocab",
+    "karachay": "бутакъ",
+    "balkar": "бутакъ"
+  },
+  {
+    "id": "u12_chapyraq",
+    "category": "vocab",
+    "karachay": "чапыракъ",
+    "balkar": "чапыракъ"
+  },
+  {
+    "id": "u12_tamyr",
+    "category": "vocab",
+    "karachay": "тамыр",
+    "balkar": "тамыр"
+  },
+  {
+    "id": "u12_narat",
+    "category": "vocab",
+    "karachay": "нарат",
+    "balkar": "нарат"
+  },
+  {
+    "id": "u12_qayin",
+    "category": "vocab",
+    "karachay": "къайын (терек)",
+    "balkar": "къайын (терек)"
+  },
+  {
+    "id": "u12_emen",
+    "category": "vocab",
+    "karachay": "эмен",
+    "balkar": "эмен"
+  },
+  {
+    "id": "u12_tal",
+    "category": "vocab",
+    "karachay": "тал",
+    "balkar": "тал"
+  },
+  {
+    "id": "u12_kyrdyk",
+    "category": "vocab",
+    "karachay": "кырдыкъ",
+    "balkar": "кырдыкъ"
+  },
+  {
+    "id": "u12_hans",
+    "category": "vocab",
+    "karachay": "ханс",
+    "balkar": "ханс"
+  },
+  {
+    "id": "u12_gyul",
+    "category": "vocab",
+    "karachay": "гюл",
+    "balkar": "гюл"
+  },
+  {
+    "id": "u12_chichek",
+    "category": "vocab",
+    "karachay": "чичек",
+    "balkar": "чичек"
+  },
+  {
+    "id": "u12_qanshaw",
+    "category": "vocab",
+    "karachay": "къаншау",
+    "balkar": "къаншау"
+  },
+  {
+    "id": "u12_buday",
+    "category": "vocab",
+    "karachay": "будай",
+    "balkar": "будай"
+  },
+  {
+    "id": "u12_arpa",
+    "category": "vocab",
+    "karachay": "арпа",
+    "balkar": "арпа"
+  },
+  {
+    "id": "u12_nartyux",
+    "category": "vocab",
+    "karachay": "нартюх",
+    "balkar": "нартюх"
+  },
+  {
+    "id": "u12_urluq",
+    "category": "vocab",
+    "karachay": "урлукъ",
+    "balkar": "урлукъ"
+  },
+  {
+    "id": "u12_bichen",
+    "category": "vocab",
+    "karachay": "бичен",
+    "balkar": "бичен"
+  },
+  {
+    "id": "u12_juwa",
+    "category": "vocab",
+    "karachay": "джууа",
+    "balkar": "жууа"
+  },
+  {
+    "id": "u12_tyurtyu",
+    "category": "vocab",
+    "karachay": "тюртю",
+    "balkar": "тюртю"
+  },
+  {
+    "id": "u12_chyghanaq",
+    "category": "vocab",
+    "karachay": "чыгъанакъ",
+    "balkar": "чыгъанакъ"
+  },
+  {
+    "id": "u12_tegenek",
+    "category": "vocab",
+    "karachay": "тегенек",
+    "balkar": "тегенек"
+  },
+  {
+    "id": "u8_byugyun",
+    "category": "vocab",
+    "karachay": "бюгюн",
+    "balkar": "бюгюн"
+  },
+  {
+    "id": "u8_tambla",
+    "category": "vocab",
+    "karachay": "тамбла",
+    "balkar": "тамбла"
+  },
+  {
+    "id": "u8_tyunene",
+    "category": "vocab",
+    "karachay": "тюнене",
+    "balkar": "тюнене"
+  },
+  {
+    "id": "u8_busaghat",
+    "category": "vocab",
+    "karachay": "бусагъат",
+    "balkar": "шёндю"
+  },
+  {
+    "id": "u8_endi",
+    "category": "vocab",
+    "karachay": "энди",
+    "balkar": "энди"
+  },
+  {
+    "id": "u8_birsikyun",
+    "category": "vocab",
+    "karachay": "бирсикюн",
+    "balkar": "бирсикюн"
+  },
+  {
+    "id": "u8_byiyil",
+    "category": "vocab",
+    "karachay": "быйыл",
+    "balkar": "быйыл"
+  },
+  {
+    "id": "u8_byltyr",
+    "category": "vocab",
+    "karachay": "былтыр",
+    "balkar": "былтыр"
+  },
+  {
+    "id": "u8_burun",
+    "category": "vocab",
+    "karachay": "бурун",
+    "balkar": "бурун"
+  },
+  {
+    "id": "u8_dzhyl",
+    "category": "vocab",
+    "karachay": "джыл",
+    "balkar": "жыл"
+  },
+  {
+    "id": "u8_dzhaz",
+    "category": "vocab",
+    "karachay": "джаз",
+    "balkar": "жаз"
+  },
+  {
+    "id": "u8_dzhay",
+    "category": "vocab",
+    "karachay": "джай",
+    "balkar": "жай"
+  },
+  {
+    "id": "u8_kyuz",
+    "category": "vocab",
+    "karachay": "кюз",
+    "balkar": "кюз"
+  },
+  {
+    "id": "u8_qysh",
+    "category": "vocab",
+    "karachay": "къыш",
+    "balkar": "къыш"
+  },
+  {
+    "id": "u8_erttenlik",
+    "category": "vocab",
+    "karachay": "эрттенлик",
+    "balkar": "эрттенлик"
+  },
+  {
+    "id": "u8_kyunorta",
+    "category": "vocab",
+    "karachay": "кюнорта",
+    "balkar": "кюнорта"
+  },
+  {
+    "id": "u8_ingir_time",
+    "category": "vocab",
+    "karachay": "ингир",
+    "balkar": "ингир"
+  },
+  {
+    "id": "u8_keche_time",
+    "category": "vocab",
+    "karachay": "кече",
+    "balkar": "кече"
+  },
+  {
+    "id": "u8_saghat",
+    "category": "vocab",
+    "karachay": "сагъат",
+    "balkar": "сагъат"
+  },
+  {
+    "id": "u8_minut",
+    "category": "vocab",
+    "karachay": "минут",
+    "balkar": "минут"
+  },
+  {
+    "id": "u8_zaman",
+    "category": "vocab",
+    "karachay": "заман",
+    "balkar": "заман"
+  },
+  {
+    "id": "u8_yiyiq",
+    "category": "vocab",
+    "karachay": "ыйыкъ",
+    "balkar": "ыйыкъ"
+  },
+  {
+    "id": "u8_yomyur",
+    "category": "vocab",
+    "karachay": "ёмюр",
+    "balkar": "ёмюр"
+  },
+  {
+    "id": "u8_bash_kyun",
+    "category": "vocab",
+    "karachay": "Баш кюн",
+    "balkar": "Баш кюн"
+  },
+  {
+    "id": "u8_gyurge_kyun",
+    "category": "vocab",
+    "karachay": "Гюрге кюн",
+    "balkar": "Гюрге кюн"
+  },
+  {
+    "id": "u8_baraz_kyun",
+    "category": "vocab",
+    "karachay": "Бараз кюн",
+    "balkar": "Бараз кюн"
+  },
+  {
+    "id": "u8_orta_kyun",
+    "category": "vocab",
+    "karachay": "Орта кюн",
+    "balkar": "Орта кюн"
+  },
+  {
+    "id": "u8_bayrym_kyun",
+    "category": "vocab",
+    "karachay": "Байрым кюн",
+    "balkar": "Байрым кюн"
+  },
+  {
+    "id": "u8_shabat_kyun",
+    "category": "vocab",
+    "karachay": "Шабат кюн",
+    "balkar": "Шабат кюн"
+  },
+  {
+    "id": "u8_yiyih_kyun",
+    "category": "vocab",
+    "karachay": "Ыйых кюн",
+    "balkar": "Ыйых кюн"
+  },
+  {
+    "id": "u8_bashil_ay",
+    "category": "vocab",
+    "karachay": "Башил ай",
+    "balkar": "Башил ай"
+  },
+  {
+    "id": "u8_bayrym_ay",
+    "category": "vocab",
+    "karachay": "Байрым ай",
+    "balkar": "Байрым ай"
+  },
+  {
+    "id": "u8_hychawman",
+    "category": "vocab",
+    "karachay": "Хычауман",
+    "balkar": "Хычауман"
+  },
+  {
+    "id": "u8_eliya",
+    "category": "vocab",
+    "karachay": "Элия",
+    "balkar": "Элия"
+  },
+  {
+    "id": "u8_qyrqar",
+    "category": "vocab",
+    "karachay": "Къыркъар",
+    "balkar": "Къыркъар"
+  },
+  {
+    "id": "u8_qyrqawuz",
+    "category": "vocab",
+    "karachay": "Къыркъаууз",
+    "balkar": "Къыркъаууз"
+  },
+  {
+    "id": "u8_ertte",
+    "category": "vocab",
+    "karachay": "эртте",
+    "balkar": "эртте"
+  },
+  {
+    "id": "u8_kech",
+    "category": "vocab",
+    "karachay": "кеч",
+    "balkar": "кеч"
+  },
+  {
+    "id": "u8_dayim",
+    "category": "vocab",
+    "karachay": "дайым",
+    "balkar": "дайым"
+  },
+  {
+    "id": "u8_terk",
+    "category": "vocab",
+    "karachay": "терк",
+    "balkar": "терк"
+  },
+  {
+    "id": "u8_aqyrn",
+    "category": "vocab",
+    "karachay": "акъыртын",
+    "balkar": "акъыртын"
+  },
+  {
+    "id": "u8_arada",
+    "category": "vocab",
+    "karachay": "арада",
+    "balkar": "арада"
+  },
+  {
+    "id": "u9_kelirge",
+    "category": "vocab",
+    "karachay": "келирге",
+    "balkar": "келирге"
+  },
+  {
+    "id": "u9_barirgha",
+    "category": "vocab",
+    "karachay": "барыргъа",
+    "balkar": "барыргъа"
+  },
+  {
+    "id": "u9_ashargha",
+    "category": "vocab",
+    "karachay": "ашаргъа",
+    "balkar": "ашаргъа"
+  },
+  {
+    "id": "u9_icherge",
+    "category": "vocab",
+    "karachay": "ичерге",
+    "balkar": "ичерге"
+  },
+  {
+    "id": "u9_syoylesherge",
+    "category": "vocab",
+    "karachay": "сёлеширге",
+    "balkar": "сёлеширге"
+  },
+  {
+    "id": "u9_bilmek",
+    "category": "vocab",
+    "karachay": "билирге",
+    "balkar": "билирге"
+  },
+  {
+    "id": "u9_syuyerme",
+    "category": "vocab",
+    "karachay": "Мен сени сюеме",
+    "balkar": "Мен сени сюеме"
+  },
+  {
+    "id": "u9_anglayma",
+    "category": "vocab",
+    "karachay": "Ангылайма",
+    "balkar": "Ангылайма"
+  },
+  {
+    "id": "u9_anglamayma",
+    "category": "vocab",
+    "karachay": "Ангыламайма",
+    "balkar": "Ангыламайма"
+  },
+  {
+    "id": "u9_eterge",
+    "category": "vocab",
+    "karachay": "этерге",
+    "balkar": "этерге"
+  },
+  {
+    "id": "u9_bolurgha",
+    "category": "vocab",
+    "karachay": "болургъа",
+    "balkar": "болургъа"
+  },
+  {
+    "id": "u9_aytyrgha",
+    "category": "vocab",
+    "karachay": "айтыргъа",
+    "balkar": "айтыргъа"
+  },
+  {
+    "id": "u9_kyoryurge",
+    "category": "vocab",
+    "karachay": "кёрюрге",
+    "balkar": "кёрюрге"
+  },
+  {
+    "id": "u9_eshitirge",
+    "category": "vocab",
+    "karachay": "эшитирге",
+    "balkar": "эшитирге"
+  },
+  {
+    "id": "u9_qarargha",
+    "category": "vocab",
+    "karachay": "къараргъа",
+    "balkar": "къараргъа"
+  },
+  {
+    "id": "u9_tyngylargha",
+    "category": "vocab",
+    "karachay": "тынгыларгъа",
+    "balkar": "тынгыларгъа"
+  },
+  {
+    "id": "u9_alyrgha",
+    "category": "vocab",
+    "karachay": "алыргъа",
+    "balkar": "алыргъа"
+  },
+  {
+    "id": "u9_berirge",
+    "category": "vocab",
+    "karachay": "берирге",
+    "balkar": "берирге"
+  },
+  {
+    "id": "u9_tururgha",
+    "category": "vocab",
+    "karachay": "турургъа",
+    "balkar": "турургъа"
+  },
+  {
+    "id": "u9_oltururgha",
+    "category": "vocab",
+    "karachay": "олтурургъа",
+    "balkar": "олтурургъа"
+  },
+  {
+    "id": "u9_jatargha",
+    "category": "vocab",
+    "karachay": "джатаргъа",
+    "balkar": "жатаргъа"
+  },
+  {
+    "id": "u9_juqlargha",
+    "category": "vocab",
+    "karachay": "джукъларгъа",
+    "balkar": "жукъларгъа"
+  },
+  {
+    "id": "u9_uyanirgha",
+    "category": "vocab",
+    "karachay": "уяныргъа",
+    "balkar": "уяныргъа"
+  },
+  {
+    "id": "u9_jashargha",
+    "category": "vocab",
+    "karachay": "джашаргъа",
+    "balkar": "жашаргъа"
+  },
+  {
+    "id": "u9_jyuryurge",
+    "category": "vocab",
+    "karachay": "джюрюрге",
+    "balkar": "жюрюрге"
+  },
+  {
+    "id": "u9_chabargha",
+    "category": "vocab",
+    "karachay": "чабаргъа",
+    "balkar": "чабаргъа"
+  },
+  {
+    "id": "u9_sekerirge",
+    "category": "vocab",
+    "karachay": "секирирге",
+    "balkar": "секирирге"
+  },
+  {
+    "id": "u9_uchargha",
+    "category": "vocab",
+    "karachay": "учаргъа",
+    "balkar": "учаргъа"
+  },
+  {
+    "id": "u9_jyuzerge",
+    "category": "vocab",
+    "karachay": "джюзерге",
+    "balkar": "жюзерге"
+  },
+  {
+    "id": "u9_achargha",
+    "category": "vocab",
+    "karachay": "ачаргъа",
+    "balkar": "ачаргъа"
+  },
+  {
+    "id": "u9_jabargha",
+    "category": "vocab",
+    "karachay": "джабаргъа",
+    "balkar": "жабаргъа"
+  },
+  {
+    "id": "u9_tabargha",
+    "category": "vocab",
+    "karachay": "табаргъа",
+    "balkar": "табаргъа"
+  },
+  {
+    "id": "u9_tas_eterge",
+    "category": "vocab",
+    "karachay": "тас этерге",
+    "balkar": "тас этерге"
+  },
+  {
+    "id": "u9_bashlargha",
+    "category": "vocab",
+    "karachay": "башларгъа",
+    "balkar": "башларгъа"
+  },
+  {
+    "id": "u9_boshargha",
+    "category": "vocab",
+    "karachay": "бошаргъа",
+    "balkar": "бошаргъа"
+  },
+  {
+    "id": "u9_oynargha",
+    "category": "vocab",
+    "karachay": "ойнаргъа",
+    "balkar": "ойнаргъа"
+  },
+  {
+    "id": "u9_jyrlargha",
+    "category": "vocab",
+    "karachay": "джырларгъа",
+    "balkar": "жырларгъа"
+  },
+  {
+    "id": "u9_kyulerge",
+    "category": "vocab",
+    "karachay": "кюлерге",
+    "balkar": "кюлерге"
+  },
+  {
+    "id": "u9_jylargha",
+    "category": "vocab",
+    "karachay": "джыларгъа",
+    "balkar": "жыларгъа"
+  },
+  {
+    "id": "u9_juwargha",
+    "category": "vocab",
+    "karachay": "джууаргъа",
+    "balkar": "жууаргъа"
+  },
+  {
+    "id": "u9_qalargha",
+    "category": "vocab",
+    "karachay": "къалыргъа",
+    "balkar": "къалыргъа"
+  },
+  {
+    "id": "u9_keterge",
+    "category": "vocab",
+    "karachay": "кетерге",
+    "balkar": "кетерге"
+  },
+  {
+    "id": "u9_qaytyrgha",
+    "category": "vocab",
+    "karachay": "къайтыргъа",
+    "balkar": "къайтыргъа"
+  },
+  {
+    "id": "u9_jetirge",
+    "category": "vocab",
+    "karachay": "джетерге",
+    "balkar": "жетерге"
+  },
+  {
+    "id": "u9_salirgha",
+    "category": "vocab",
+    "karachay": "салыргъа",
+    "balkar": "салыргъа"
+  },
+  {
+    "id": "u9_tuturgha",
+    "category": "vocab",
+    "karachay": "тутаргъа",
+    "balkar": "тутаргъа"
+  },
+  {
+    "id": "u9_qoyargha",
+    "category": "vocab",
+    "karachay": "къояргъа",
+    "balkar": "къояргъа"
+  },
+  {
+    "id": "u15_ishlerge",
+    "category": "vocab",
+    "karachay": "ишлерге",
+    "balkar": "ишлерге"
+  },
+  {
+    "id": "u15_oqurgha",
+    "category": "vocab",
+    "karachay": "окъургъа",
+    "balkar": "окъургъа"
+  },
+  {
+    "id": "u15_jazargha",
+    "category": "vocab",
+    "karachay": "джазаргъа",
+    "balkar": "жазаргъа"
+  },
+  {
+    "id": "u15_angylargha",
+    "category": "vocab",
+    "karachay": "ангыларгъа",
+    "balkar": "ангыларгъа"
+  },
+  {
+    "id": "u15_oylargha",
+    "category": "vocab",
+    "karachay": "ойларгъа",
+    "balkar": "ойларгъа"
+  },
+  {
+    "id": "u15_unuturgha",
+    "category": "vocab",
+    "karachay": "унутургъа",
+    "balkar": "унутургъа"
+  },
+  {
+    "id": "u15_esgerirge",
+    "category": "vocab",
+    "karachay": "эсгерирге",
+    "balkar": "эсгерирге"
+  },
+  {
+    "id": "u15_iynanirgha",
+    "category": "vocab",
+    "karachay": "ийнаныргъа",
+    "balkar": "ийнаныргъа"
+  },
+  {
+    "id": "u15_yuyrenirge",
+    "category": "vocab",
+    "karachay": "юйренирге",
+    "balkar": "юйренирге"
+  },
+  {
+    "id": "u15_yuyretirge",
+    "category": "vocab",
+    "karachay": "юйретирге",
+    "balkar": "юйретирге"
+  },
+  {
+    "id": "u15_syuerge",
+    "category": "vocab",
+    "karachay": "сюерге",
+    "balkar": "сюерге"
+  },
+  {
+    "id": "u15_izlerge",
+    "category": "vocab",
+    "karachay": "излерге",
+    "balkar": "излерге"
+  },
+  {
+    "id": "u15_tilerge",
+    "category": "vocab",
+    "karachay": "тилерге",
+    "balkar": "тилерге"
+  },
+  {
+    "id": "u15_sorurgha",
+    "category": "vocab",
+    "karachay": "сорургъа",
+    "balkar": "сорургъа"
+  },
+  {
+    "id": "u15_juwab_berirge",
+    "category": "vocab",
+    "karachay": "джууаб берирге",
+    "balkar": "жууаб берирге"
+  },
+  {
+    "id": "u15_bolushurgha",
+    "category": "vocab",
+    "karachay": "болушургъа",
+    "balkar": "болушургъа"
+  },
+  {
+    "id": "u15_saqlargha",
+    "category": "vocab",
+    "karachay": "сакъларгъа",
+    "balkar": "сакъларгъа"
+  },
+  {
+    "id": "u15_kyorgyuzirge",
+    "category": "vocab",
+    "karachay": "кёргюзюрге",
+    "balkar": "кёргюзюрге"
+  },
+  {
+    "id": "u15_satyrgha",
+    "category": "vocab",
+    "karachay": "сатаргъа",
+    "balkar": "сатаргъа"
+  },
+  {
+    "id": "u15_satyb_alyrgha",
+    "category": "vocab",
+    "karachay": "сатыб алыргъа",
+    "balkar": "сатыб алыргъа"
+  },
+  {
+    "id": "u15_tyolerge",
+    "category": "vocab",
+    "karachay": "тёлерге",
+    "balkar": "тёлерге"
+  },
+  {
+    "id": "u15_bishirirge",
+    "category": "vocab",
+    "karachay": "биширирге",
+    "balkar": "биширирге"
+  },
+  {
+    "id": "u15_tigerge",
+    "category": "vocab",
+    "karachay": "тигерге",
+    "balkar": "тигерге"
+  },
+  {
+    "id": "u15_tazalargha",
+    "category": "vocab",
+    "karachay": "тазаларгъа",
+    "balkar": "тазаларгъа"
+  },
+  {
+    "id": "u15_tizerge",
+    "category": "vocab",
+    "karachay": "тизерге",
+    "balkar": "тизерге"
+  },
+  {
+    "id": "u15_keserge",
+    "category": "vocab",
+    "karachay": "кесерге",
+    "balkar": "кесерге"
+  },
+  {
+    "id": "u15_syundyrge",
+    "category": "vocab",
+    "karachay": "сындырыргъа",
+    "balkar": "сындырыргъа"
+  },
+  {
+    "id": "u15_jashyrirgha",
+    "category": "vocab",
+    "karachay": "джашырыргъа",
+    "balkar": "жашырыргъа"
+  },
+  {
+    "id": "u15_chakyryrgha",
+    "category": "vocab",
+    "karachay": "чакъырыргъа",
+    "balkar": "чакъырыргъа"
+  },
+  {
+    "id": "u15_mahtargha",
+    "category": "vocab",
+    "karachay": "махтаргъа",
+    "balkar": "махтаргъа"
+  },
+  {
+    "id": "u15_tyoshlerge",
+    "category": "vocab",
+    "karachay": "тёзерге",
+    "balkar": "тёзерге"
+  },
+  {
+    "id": "u15_tyurtyurge",
+    "category": "vocab",
+    "karachay": "тюртерге",
+    "balkar": "тюртерге"
+  },
+  {
+    "id": "u15_tartargha",
+    "category": "vocab",
+    "karachay": "тартаргъа",
+    "balkar": "тартаргъа"
+  },
+  {
+    "id": "u15_ururgha",
+    "category": "vocab",
+    "karachay": "урургъа",
+    "balkar": "урургъа"
+  },
+  {
+    "id": "u15_jyiyargha",
+    "category": "vocab",
+    "karachay": "джыяргъа",
+    "balkar": "жыяргъа"
+  },
+  {
+    "id": "u15_oyashirgha",
+    "category": "vocab",
+    "karachay": "ойлашыргъа",
+    "balkar": "ойлашыргъа"
+  },
+  {
+    "id": "u15_quchaqlargha",
+    "category": "vocab",
+    "karachay": "къучакъларгъа",
+    "balkar": "къучакъларгъа"
+  },
+  {
+    "id": "u15_jibek_send",
+    "category": "vocab",
+    "karachay": "иерге",
+    "balkar": "иерге"
+  },
+  {
+    "id": "u15_alyshtyrgha",
+    "category": "vocab",
+    "karachay": "алышдырыргъа",
+    "balkar": "алышдырыргъа"
+  },
+  {
+    "id": "u15_tyurlendirirge",
+    "category": "vocab",
+    "karachay": "тюрлендирирге",
+    "balkar": "тюрлендирирге"
+  },
+  {
+    "id": "u15_quwanirgha",
+    "category": "vocab",
+    "karachay": "къууаныргъа",
+    "balkar": "къууаныргъа"
+  },
+  {
+    "id": "u15_qorqurgha",
+    "category": "vocab",
+    "karachay": "къоркъургъа",
+    "balkar": "къоркъургъа"
+  },
+  {
+    "id": "u16_shahar",
+    "category": "vocab",
+    "karachay": "шахар",
+    "balkar": "шахар"
+  },
+  {
+    "id": "u16_el",
+    "category": "vocab",
+    "karachay": "эл",
+    "balkar": "эл"
+  },
+  {
+    "id": "u16_oram",
+    "category": "vocab",
+    "karachay": "орам",
+    "balkar": "орам"
+  },
+  {
+    "id": "u16_jol",
+    "category": "vocab",
+    "karachay": "джол",
+    "balkar": "жол"
+  },
+  {
+    "id": "u16_kyopyur",
+    "category": "vocab",
+    "karachay": "кёпюр",
+    "balkar": "кёпюр"
+  },
+  {
+    "id": "u16_bazar",
+    "category": "vocab",
+    "karachay": "базар",
+    "balkar": "базар"
+  },
+  {
+    "id": "u16_tyuken",
+    "category": "vocab",
+    "karachay": "тюкен",
+    "balkar": "тюкен"
+  },
+  {
+    "id": "u16_shkol",
+    "category": "vocab",
+    "karachay": "школ",
+    "balkar": "школ"
+  },
+  {
+    "id": "u16_bolnitsa",
+    "category": "vocab",
+    "karachay": "больница",
+    "balkar": "больница"
+  },
+  {
+    "id": "u16_maydan",
+    "category": "vocab",
+    "karachay": "майдан",
+    "balkar": "майдан"
+  },
+  {
+    "id": "u16_ong",
+    "category": "vocab",
+    "karachay": "онг",
+    "balkar": "онг"
+  },
+  {
+    "id": "u16_sol",
+    "category": "vocab",
+    "karachay": "сол",
+    "balkar": "сол"
+  },
+  {
+    "id": "u16_allynda",
+    "category": "vocab",
+    "karachay": "аллында",
+    "balkar": "аллында"
+  },
+  {
+    "id": "u16_artynda",
+    "category": "vocab",
+    "karachay": "артында",
+    "balkar": "артында"
+  },
+  {
+    "id": "u16_ichinde",
+    "category": "vocab",
+    "karachay": "ичинде",
+    "balkar": "ичинде"
+  },
+  {
+    "id": "u16_tyshynda",
+    "category": "vocab",
+    "karachay": "тышында",
+    "balkar": "тышында"
+  },
+  {
+    "id": "u16_oghary",
+    "category": "vocab",
+    "karachay": "огъары",
+    "balkar": "огъары"
+  },
+  {
+    "id": "u16_enishge",
+    "category": "vocab",
+    "karachay": "энишге",
+    "balkar": "энишге"
+  },
+  {
+    "id": "u16_uzaq",
+    "category": "vocab",
+    "karachay": "узакъ",
+    "balkar": "узакъ"
+  },
+  {
+    "id": "u16_juwuq_near",
+    "category": "vocab",
+    "karachay": "джууукъда",
+    "balkar": "жууукъда"
+  },
+  {
+    "id": "u16_arba",
+    "category": "vocab",
+    "karachay": "арба",
+    "balkar": "арба"
+  },
+  {
+    "id": "u16_mashin",
+    "category": "vocab",
+    "karachay": "машина",
+    "balkar": "машина"
+  },
+  {
+    "id": "u16_poezd",
+    "category": "vocab",
+    "karachay": "поезд",
+    "balkar": "поезд"
+  },
+  {
+    "id": "u16_samolet",
+    "category": "vocab",
+    "karachay": "самолёт",
+    "balkar": "самолёт"
+  },
+  {
+    "id": "u16_qayiq",
+    "category": "vocab",
+    "karachay": "къайыкъ",
+    "balkar": "къайыкъ"
+  },
+  {
+    "id": "u16_bilet",
+    "category": "vocab",
+    "karachay": "билет",
+    "balkar": "билет"
+  },
+  {
+    "id": "u16_achha",
+    "category": "vocab",
+    "karachay": "ачха",
+    "balkar": "ахча"
+  },
+  {
+    "id": "u16_som",
+    "category": "vocab",
+    "karachay": "сом",
+    "balkar": "сом"
+  },
+  {
+    "id": "u16_kepek",
+    "category": "vocab",
+    "karachay": "кепек",
+    "balkar": "кепек"
+  },
+  {
+    "id": "u16_bagha",
+    "category": "vocab",
+    "karachay": "багъа",
+    "balkar": "багъа"
+  },
+  {
+    "id": "u16_baghaly",
+    "category": "vocab",
+    "karachay": "багъалы",
+    "balkar": "багъалы"
+  },
+  {
+    "id": "u16_uchuz",
+    "category": "vocab",
+    "karachay": "учуз",
+    "balkar": "учуз"
+  },
+  {
+    "id": "u16_satyw",
+    "category": "vocab",
+    "karachay": "сатыу",
+    "balkar": "сатыу"
+  },
+  {
+    "id": "u16_satywchu",
+    "category": "vocab",
+    "karachay": "сатыучу",
+    "balkar": "сатыучу"
+  },
+  {
+    "id": "u16_tyukenci",
+    "category": "vocab",
+    "karachay": "тюкенчи",
+    "balkar": "тюкенчи"
+  },
+  {
+    "id": "u16_jolawchu",
+    "category": "vocab",
+    "karachay": "джолаучу",
+    "balkar": "жолаучу"
+  },
+  {
+    "id": "u16_qonalqa",
+    "category": "vocab",
+    "karachay": "къонакъ юй",
+    "balkar": "къонакъ юй"
+  },
+  {
+    "id": "u16_qral",
+    "category": "vocab",
+    "karachay": "кърал",
+    "balkar": "кърал"
+  },
+  {
+    "id": "u16_jurt",
+    "category": "vocab",
+    "karachay": "джурт",
+    "balkar": "журт"
+  },
+  {
+    "id": "u16_cheger",
+    "category": "vocab",
+    "karachay": "чек",
+    "balkar": "чек"
+  },
+  {
+    "id": "u17_ish",
+    "category": "vocab",
+    "karachay": "иш",
+    "balkar": "иш"
+  },
+  {
+    "id": "u17_ustaz",
+    "category": "vocab",
+    "karachay": "устаз",
+    "balkar": "устаз"
+  },
+  {
+    "id": "u17_sohtu",
+    "category": "vocab",
+    "karachay": "окъуучу",
+    "balkar": "окъуучу"
+  },
+  {
+    "id": "u17_ders",
+    "category": "vocab",
+    "karachay": "дерс",
+    "balkar": "дерс"
+  },
+  {
+    "id": "u17_kitab",
+    "category": "vocab",
+    "karachay": "китаб",
+    "balkar": "китаб"
+  },
+  {
+    "id": "u17_derslik",
+    "category": "vocab",
+    "karachay": "дерслик",
+    "balkar": "дерслик"
+  },
+  {
+    "id": "u17_syozlyuk",
+    "category": "vocab",
+    "karachay": "сёзлюк",
+    "balkar": "сёзлюк"
+  },
+  {
+    "id": "u17_tefter",
+    "category": "vocab",
+    "karachay": "тефтер",
+    "balkar": "тефтер"
+  },
+  {
+    "id": "u17_qalam",
+    "category": "vocab",
+    "karachay": "къалам",
+    "balkar": "къалам"
+  },
+  {
+    "id": "u17_qaghyt",
+    "category": "vocab",
+    "karachay": "къагъыт",
+    "balkar": "къагъыт"
+  },
+  {
+    "id": "u17_harf",
+    "category": "vocab",
+    "karachay": "харф",
+    "balkar": "харф"
+  },
+  {
+    "id": "u17_syoz",
+    "category": "vocab",
+    "karachay": "сёз",
+    "balkar": "сёз"
+  },
+  {
+    "id": "u17_jumla",
+    "category": "vocab",
+    "karachay": "джумла",
+    "balkar": "жумла"
+  },
+  {
+    "id": "u17_bilim",
+    "category": "vocab",
+    "karachay": "билим",
+    "balkar": "билим"
+  },
+  {
+    "id": "u17_aqyl",
+    "category": "vocab",
+    "karachay": "акъыл",
+    "balkar": "акъыл"
+  },
+  {
+    "id": "u17_oqyw",
+    "category": "vocab",
+    "karachay": "окъуу",
+    "balkar": "окъуу"
+  },
+  {
+    "id": "u17_jazywchu",
+    "category": "vocab",
+    "karachay": "джазыучу",
+    "balkar": "жазыучу"
+  },
+  {
+    "id": "u17_shayir",
+    "category": "vocab",
+    "karachay": "шайыр",
+    "balkar": "шайыр"
+  },
+  {
+    "id": "u17_nazmu",
+    "category": "vocab",
+    "karachay": "назму",
+    "balkar": "назму"
+  },
+  {
+    "id": "u17_jyr",
+    "category": "vocab",
+    "karachay": "джыр",
+    "balkar": "жыр"
+  },
+  {
+    "id": "u17_jyrchy",
+    "category": "vocab",
+    "karachay": "джырчы",
+    "balkar": "жырчы"
+  },
+  {
+    "id": "u17_sybyzghy",
+    "category": "vocab",
+    "karachay": "сыбызгъы",
+    "balkar": "сыбызгъы"
+  },
+  {
+    "id": "u17_qobuz",
+    "category": "vocab",
+    "karachay": "къобуз",
+    "balkar": "къобуз"
+  },
+  {
+    "id": "u17_usta",
+    "category": "vocab",
+    "karachay": "уста",
+    "balkar": "уста"
+  },
+  {
+    "id": "u17_temirchi",
+    "category": "vocab",
+    "karachay": "темирчи",
+    "balkar": "темирчи"
+  },
+  {
+    "id": "u17_aghach_usta",
+    "category": "vocab",
+    "karachay": "агъач уста",
+    "balkar": "агъач уста"
+  },
+  {
+    "id": "u17_qurulushchu",
+    "category": "vocab",
+    "karachay": "къурулушчу",
+    "balkar": "къурулушчу"
+  },
+  {
+    "id": "u17_ishchi",
+    "category": "vocab",
+    "karachay": "ишчи",
+    "balkar": "ишчи"
+  },
+  {
+    "id": "u17_qulluqchu",
+    "category": "vocab",
+    "karachay": "къуллукъчу",
+    "balkar": "къуллукъчу"
+  },
+  {
+    "id": "u17_taryh",
+    "category": "vocab",
+    "karachay": "тарых",
+    "balkar": "тарых"
+  },
+  {
+    "id": "u17_halq",
+    "category": "vocab",
+    "karachay": "халкъ",
+    "balkar": "халкъ"
+  },
+  {
+    "id": "u17_millet",
+    "category": "vocab",
+    "karachay": "миллет",
+    "balkar": "миллет"
+  },
+  {
+    "id": "u17_suret",
+    "category": "vocab",
+    "karachay": "сурат",
+    "balkar": "сурат"
+  },
+  {
+    "id": "u17_habar",
+    "category": "vocab",
+    "karachay": "хапар",
+    "balkar": "хапар"
+  },
+  {
+    "id": "u17_maana",
+    "category": "vocab",
+    "karachay": "магъана",
+    "balkar": "магъана"
+  },
+  {
+    "id": "u10_namys",
+    "category": "vocab",
+    "karachay": "намыс",
+    "balkar": "намыс"
+  },
+  {
+    "id": "u10_adet",
+    "category": "vocab",
+    "karachay": "адет",
+    "balkar": "адет"
+  },
+  {
+    "id": "u10_alghysh",
+    "category": "vocab",
+    "karachay": "алгъыш",
+    "balkar": "алгъыш"
+  },
+  {
+    "id": "u10_dzhyurek",
+    "category": "vocab",
+    "karachay": "джюрек",
+    "balkar": "жюрек"
+  },
+  {
+    "id": "u10_tamada",
+    "category": "vocab",
+    "karachay": "тамада",
+    "balkar": "тамада"
+  },
+  {
+    "id": "u10_nasyb",
+    "category": "vocab",
+    "karachay": "Насыблы болугъуз!",
+    "balkar": "Насыблы болугъуз!"
+  },
+  {
+    "id": "u10_ish_qolay",
+    "category": "vocab",
+    "karachay": "Иш къолай болсун!",
+    "balkar": "Иш къолай болсун!"
+  },
+  {
+    "id": "u10_kesinge_saq",
+    "category": "vocab",
+    "karachay": "Кесинге сакъ бол!",
+    "balkar": "Кесинге сакъ бол!"
+  },
+  {
+    "id": "u10_qonaqbaylyq",
+    "category": "vocab",
+    "karachay": "къонакъбайлыкъ",
+    "balkar": "къонакъбайлыкъ"
+  },
+  {
+    "id": "u10_tyor",
+    "category": "vocab",
+    "karachay": "тёр",
+    "balkar": "тёр"
+  },
+  {
+    "id": "u10_siy",
+    "category": "vocab",
+    "karachay": "сый",
+    "balkar": "сый"
+  },
+  {
+    "id": "u10_hurmet",
+    "category": "vocab",
+    "karachay": "хурмет",
+    "balkar": "хурмет"
+  },
+  {
+    "id": "u10_uyat",
+    "category": "vocab",
+    "karachay": "уят",
+    "balkar": "уят"
+  },
+  {
+    "id": "u10_sabyrlyq",
+    "category": "vocab",
+    "karachay": "сабырлыкъ",
+    "balkar": "сабырлыкъ"
+  },
+  {
+    "id": "u10_oghurlyluq",
+    "category": "vocab",
+    "karachay": "огъурлулукъ",
+    "balkar": "огъурлулукъ"
+  },
+  {
+    "id": "u10_jigitlik",
+    "category": "vocab",
+    "karachay": "джигитлик",
+    "balkar": "жигитлик"
+  },
+  {
+    "id": "u10_tyuzlyuk",
+    "category": "vocab",
+    "karachay": "тюзлюк",
+    "balkar": "тюзлюк"
+  },
+  {
+    "id": "u10_kertilik",
+    "category": "vocab",
+    "karachay": "кертилик",
+    "balkar": "кертилик"
+  },
+  {
+    "id": "u10_jan",
+    "category": "vocab",
+    "karachay": "джан",
+    "balkar": "жан"
+  },
+  {
+    "id": "u10_kyol_heart",
+    "category": "vocab",
+    "karachay": "кёл",
+    "balkar": "кёл"
+  },
+  {
+    "id": "u10_umut",
+    "category": "vocab",
+    "karachay": "умут",
+    "balkar": "умут"
+  },
+  {
+    "id": "u10_yshanuw",
+    "category": "vocab",
+    "karachay": "ышаныу",
+    "balkar": "ышаныу"
+  },
+  {
+    "id": "u10_quwanch",
+    "category": "vocab",
+    "karachay": "къууанч",
+    "balkar": "къууанч"
+  },
+  {
+    "id": "u10_qayghy",
+    "category": "vocab",
+    "karachay": "къайгъы",
+    "balkar": "къайгъы"
+  },
+  {
+    "id": "u10_mamyryq",
+    "category": "vocab",
+    "karachay": "мамырлыкъ",
+    "balkar": "мамырлыкъ"
+  },
+  {
+    "id": "u10_bereket",
+    "category": "vocab",
+    "karachay": "берекет",
+    "balkar": "берекет"
+  },
+  {
+    "id": "u10_duwa",
+    "category": "vocab",
+    "karachay": "дууа",
+    "balkar": "дууа"
+  },
+  {
+    "id": "u10_namaz",
+    "category": "vocab",
+    "karachay": "намаз",
+    "balkar": "намаз"
+  },
+  {
+    "id": "u10_oraza",
+    "category": "vocab",
+    "karachay": "ораза",
+    "balkar": "ораза"
+  },
+  {
+    "id": "u10_qurman",
+    "category": "vocab",
+    "karachay": "къурман",
+    "balkar": "къурман"
+  },
+  {
+    "id": "u10_bayram",
+    "category": "vocab",
+    "karachay": "байрам",
+    "balkar": "байрам"
+  },
+  {
+    "id": "u10_mezgit",
+    "category": "vocab",
+    "karachay": "мезгит",
+    "balkar": "мезгит"
+  },
+  {
+    "id": "u10_iman",
+    "category": "vocab",
+    "karachay": "иман",
+    "balkar": "иман"
+  },
+  {
+    "id": "u10_sawab",
+    "category": "vocab",
+    "karachay": "сауаб",
+    "balkar": "сауаб"
+  },
+  {
+    "id": "u10_gyunyah",
+    "category": "vocab",
+    "karachay": "гюнях",
+    "balkar": "гюнях"
+  },
+  {
+    "id": "u10_juma",
+    "category": "vocab",
+    "karachay": "джума",
+    "balkar": "жума"
+  },
+  {
+    "id": "u19_manga",
+    "category": "vocab",
+    "karachay": "манга",
+    "balkar": "манга"
+  },
+  {
+    "id": "u19_sanga",
+    "category": "vocab",
+    "karachay": "санга",
+    "balkar": "санга"
+  },
+  {
+    "id": "u19_anga",
+    "category": "vocab",
+    "karachay": "анга",
+    "balkar": "анга"
+  },
+  {
+    "id": "u19_bizge",
+    "category": "vocab",
+    "karachay": "бизге",
+    "balkar": "бизге"
+  },
+  {
+    "id": "u19_sizge",
+    "category": "vocab",
+    "karachay": "сизге",
+    "balkar": "сизге"
+  },
+  {
+    "id": "u19_alagha",
+    "category": "vocab",
+    "karachay": "алагъа",
+    "balkar": "алагъа"
+  },
+  {
+    "id": "u19_mende",
+    "category": "vocab",
+    "karachay": "менде",
+    "balkar": "менде"
+  },
+  {
+    "id": "u19_sende",
+    "category": "vocab",
+    "karachay": "сенде",
+    "balkar": "сенде"
+  },
+  {
+    "id": "u19_bizde",
+    "category": "vocab",
+    "karachay": "бизде",
+    "balkar": "бизде"
+  },
+  {
+    "id": "u19_sizde",
+    "category": "vocab",
+    "karachay": "сизде",
+    "balkar": "сизде"
+  },
+  {
+    "id": "u19_alarda",
+    "category": "vocab",
+    "karachay": "алада",
+    "balkar": "алада"
+  },
+  {
+    "id": "u19_menden",
+    "category": "vocab",
+    "karachay": "менден",
+    "balkar": "менден"
+  },
+  {
+    "id": "u19_senden",
+    "category": "vocab",
+    "karachay": "сенден",
+    "balkar": "сенден"
+  },
+  {
+    "id": "u19_andan",
+    "category": "vocab",
+    "karachay": "андан",
+    "balkar": "андан"
+  },
+  {
+    "id": "u19_any",
+    "category": "vocab",
+    "karachay": "аны",
+    "balkar": "аны"
+  },
+  {
+    "id": "u19_bizni",
+    "category": "vocab",
+    "karachay": "бизни",
+    "balkar": "бизни"
+  },
+  {
+    "id": "u19_sizni",
+    "category": "vocab",
+    "karachay": "сизни",
+    "balkar": "сизни"
+  },
+  {
+    "id": "u19_alany",
+    "category": "vocab",
+    "karachay": "аланы",
+    "balkar": "аланы"
+  },
+  {
+    "id": "u19_kerekdi",
+    "category": "vocab",
+    "karachay": "керекди",
+    "balkar": "керекди"
+  },
+  {
+    "id": "u19_kerek_tyuldu",
+    "category": "vocab",
+    "karachay": "керек тюлдю",
+    "balkar": "керек тюйюлдю"
+  },
+  {
+    "id": "u19_bolady",
+    "category": "vocab",
+    "karachay": "болады",
+    "balkar": "болады"
+  },
+  {
+    "id": "u19_bolmaydy",
+    "category": "vocab",
+    "karachay": "болмайды",
+    "balkar": "болмайды"
+  },
+  {
+    "id": "u19_yuchyun",
+    "category": "vocab",
+    "karachay": "ючюн",
+    "balkar": "ючюн"
+  },
+  {
+    "id": "u19_kibik",
+    "category": "vocab",
+    "karachay": "кибик",
+    "balkar": "кибик"
+  },
+  {
+    "id": "u19_deri",
+    "category": "vocab",
+    "karachay": "дери",
+    "balkar": "дери"
+  },
+  {
+    "id": "u19_sora",
+    "category": "vocab",
+    "karachay": "сора",
+    "balkar": "сора"
+  },
+  {
+    "id": "u19_algha",
+    "category": "vocab",
+    "karachay": "алгъа",
+    "balkar": "алгъа"
+  },
+  {
+    "id": "u19_birge",
+    "category": "vocab",
+    "karachay": "бирге",
+    "balkar": "бирге"
+  },
+  {
+    "id": "u19_bashha",
+    "category": "vocab",
+    "karachay": "башха",
+    "balkar": "башха"
+  },
+  {
+    "id": "u19_yusyunde",
+    "category": "vocab",
+    "karachay": "юсюнде",
+    "balkar": "юсюнде"
+  },
+  {
+    "id": "u19_tyubyunde",
+    "category": "vocab",
+    "karachay": "тюбюнде",
+    "balkar": "тюбюнде"
+  },
+  {
+    "id": "u19_janynda",
+    "category": "vocab",
+    "karachay": "джанында",
+    "balkar": "жанында"
+  },
+  {
+    "id": "u19_tuwrasynda",
+    "category": "vocab",
+    "karachay": "туурасында",
+    "balkar": "туурасында"
+  },
+  {
+    "id": "u19_alay_a",
+    "category": "vocab",
+    "karachay": "алай а",
+    "balkar": "алай а"
+  },
+  {
+    "id": "u19_emda",
+    "category": "vocab",
+    "karachay": "эмда",
+    "balkar": "эмда"
+  },
+  {
+    "id": "u19_oghese",
+    "category": "vocab",
+    "karachay": "огъесе",
+    "balkar": "огъесе"
+  },
+  {
+    "id": "u19_eger",
+    "category": "vocab",
+    "karachay": "эгер",
+    "balkar": "эгер"
+  },
+  {
+    "id": "u19_nek_deseng",
+    "category": "vocab",
+    "karachay": "нек десенг",
+    "balkar": "нек десенг"
+  },
+  {
+    "id": "u19_sebeb",
+    "category": "vocab",
+    "karachay": "себеб",
+    "balkar": "себеб"
+  },
+  {
+    "id": "u19_bolur",
+    "category": "vocab",
+    "karachay": "болур",
+    "balkar": "болур"
+  },
+  {
+    "id": "u19_deb",
+    "category": "vocab",
+    "karachay": "деб",
+    "balkar": "деб"
+  },
+  {
+    "id": "u19_da_too",
+    "category": "vocab",
+    "karachay": "да / де",
+    "balkar": "да / де"
+  },
+  {
+    "id": "u19_qadar",
+    "category": "vocab",
+    "karachay": "къадар",
+    "balkar": "къадар"
+  },
+  {
+    "id": "u19_sayyn",
+    "category": "vocab",
+    "karachay": "сайын",
+    "balkar": "сайын"
+  },
+  {
+    "id": "u19_arasında",
+    "category": "vocab",
+    "karachay": "арасында",
+    "balkar": "арасында"
+  },
+  {
+    "id": "u19_tögereginde",
+    "category": "vocab",
+    "karachay": "тёгерегинде",
+    "balkar": "тёгерегинде"
+  },
+  {
+    "id": "u19_kesi",
+    "category": "vocab",
+    "karachay": "кеси",
+    "balkar": "кеси"
+  },
+  {
+    "id": "u19_biri_birine",
+    "category": "vocab",
+    "karachay": "бири-бирине",
+    "balkar": "бири-бирине"
+  },
+  {
+    "id": "u19_qallay_da",
+    "category": "vocab",
+    "karachay": "къаллай да болса",
+    "balkar": "къаллай да болса"
+  },
+  {
+    "id": "u19_har_zaman",
+    "category": "vocab",
+    "karachay": "хар заманда",
+    "balkar": "хар заманда"
+  },
+  {
+    "id": "u19_chyn",
+    "category": "vocab",
+    "karachay": "чын",
+    "balkar": "чын"
+  },
+  {
+    "id": "u19_oğunaq",
+    "category": "vocab",
+    "karachay": "огъунакъ",
+    "balkar": "огъунакъ"
+  },
+  {
+    "id": "u19_quruy",
+    "category": "vocab",
+    "karachay": "къуру",
+    "balkar": "къуру"
+  },
+  {
+    "id": "u19_tek",
+    "category": "vocab",
+    "karachay": "тек",
+    "balkar": "тек"
+  },
+  {
+    "id": "u19_tegaran",
+    "category": "vocab",
+    "karachay": "тегаран",
+    "balkar": "тегаран"
+  },
+  {
+    "id": "u19_jeterlik",
+    "category": "vocab",
+    "karachay": "джетерлик",
+    "balkar": "жетерлик"
+  },
+  {
+    "id": "u19_kerak_go",
+    "category": "vocab",
+    "karachay": "Барыргъа керекме",
+    "balkar": "Барыргъа керекме"
+  },
+  {
+    "id": "u19_izleym",
+    "category": "vocab",
+    "karachay": "Мен барыргъа излейме",
+    "balkar": "Мен барыргъа излейме"
+  },
+  {
+    "id": "u19_birege_ok",
+    "category": "vocab",
+    "karachay": "Мен аны билеме",
+    "balkar": "Мен аны билеме"
+  },
+  {
+    "id": "u19_bilmeyme",
+    "category": "vocab",
+    "karachay": "Мен билмейме",
+    "balkar": "Мен билмейме"
+  },
+  {
+    "id": "u20_ne_habar",
+    "category": "vocab",
+    "karachay": "Не хапар барды?",
+    "balkar": "Не хапар барды?"
+  },
+  {
+    "id": "u20_igilikdi",
+    "category": "vocab",
+    "karachay": "Игиликди, шукур!",
+    "balkar": "Игиликди, шукур!"
+  },
+  {
+    "id": "u20_ne_etese",
+    "category": "vocab",
+    "karachay": "Не этесе?",
+    "balkar": "Не этесе?"
+  },
+  {
+    "id": "u20_qayry_barasa",
+    "category": "vocab",
+    "karachay": "Къайры бараса?",
+    "balkar": "Къайры бараса?"
+  },
+  {
+    "id": "u20_yuyge_barama",
+    "category": "vocab",
+    "karachay": "Юйге барама",
+    "balkar": "Юйге барама"
+  },
+  {
+    "id": "u20_tyunene_ne",
+    "category": "vocab",
+    "karachay": "Тюнене не этдинг?",
+    "balkar": "Тюнене не этдинг?"
+  },
+  {
+    "id": "u20_tambla_ne",
+    "category": "vocab",
+    "karachay": "Тамбла не этериксе?",
+    "balkar": "Тамбла не этериксе?"
+  },
+  {
+    "id": "u20_bolushughuz",
+    "category": "vocab",
+    "karachay": "Манга болушугъуз!",
+    "balkar": "Манга болушугъуз!"
+  },
+  {
+    "id": "u20_bu_nencha",
+    "category": "vocab",
+    "karachay": "Бу ненча сомду?",
+    "balkar": "Бу ненча сомду?"
+  },
+  {
+    "id": "u20_bek_baghaly",
+    "category": "vocab",
+    "karachay": "Бек багъалыды",
+    "balkar": "Бек багъалыды"
+  },
+  {
+    "id": "u20_manga_kerek",
+    "category": "vocab",
+    "karachay": "Манга бу керекди",
+    "balkar": "Манга бу керекди"
+  },
+  {
+    "id": "u20_achykmy",
+    "category": "vocab",
+    "karachay": "Ачыкъмыды?",
+    "balkar": "Ачыкъмыды?"
+  },
+  {
+    "id": "u20_jabyqdy",
+    "category": "vocab",
+    "karachay": "Джабыкъды",
+    "balkar": "Жабыкъды"
+  },
+  {
+    "id": "u20_arydym",
+    "category": "vocab",
+    "karachay": "Мен арыдым",
+    "balkar": "Мен арыдым"
+  },
+  {
+    "id": "u20_suwsadym",
+    "category": "vocab",
+    "karachay": "Мен суусадым",
+    "balkar": "Мен суусадым"
+  },
+  {
+    "id": "u20_achdym",
+    "category": "vocab",
+    "karachay": "Мен ач болдум",
+    "balkar": "Мен ач болдум"
+  },
+  {
+    "id": "u20_ong_janyna",
+    "category": "vocab",
+    "karachay": "Онг джанына бурулугъуз",
+    "balkar": "Онг жанына бурулугъуз"
+  },
+  {
+    "id": "u20_sol_janyna",
+    "category": "vocab",
+    "karachay": "Сол джанына бурулугъуз",
+    "balkar": "Сол жанына бурулугъуз"
+  },
+  {
+    "id": "u20_tuwra_bar",
+    "category": "vocab",
+    "karachay": "Туура барыгъыз",
+    "balkar": "Туура барыгъыз"
+  },
+  {
+    "id": "u20_qayda_ort",
+    "category": "vocab",
+    "karachay": "Вокзал къайдады?",
+    "balkar": "Вокзал къайдады?"
+  },
+  {
+    "id": "u20_tanyshhan",
+    "category": "vocab",
+    "karachay": "Танышханыма къууандым!",
+    "balkar": "Танышханыма къууандым!"
+  },
+  {
+    "id": "u20_biznikine",
+    "category": "vocab",
+    "karachay": "Бизникине къонакъгъа келигиз!",
+    "balkar": "Бизникине къонакъгъа келигиз!"
+  },
+  {
+    "id": "u20_aqyrtyn_syoy",
+    "category": "vocab",
+    "karachay": "Акъыртын сёлешигиз, тилейме",
+    "balkar": "Акъыртын сёлешигиз, тилейме"
+  },
+  {
+    "id": "u20_qaytar",
+    "category": "vocab",
+    "karachay": "Дагъыда бир кере айтыгъыз",
+    "balkar": "Дагъыда бир кере айтыгъыз"
+  },
+  {
+    "id": "u20_bulay_qalay",
+    "category": "vocab",
+    "karachay": "Былай къарачайча къалай айтылады?",
+    "balkar": "Былай къарачайча къалай айтылады?"
+  },
+  {
+    "id": "u20_bash_yusyune",
+    "category": "vocab",
+    "karachay": "Баш юсюне!",
+    "balkar": "Баш юсюне!"
+  },
+  {
+    "id": "u20_mashallah",
+    "category": "vocab",
+    "karachay": "Машаллах!",
+    "balkar": "Машаллах!"
+  },
+  {
+    "id": "u20_sabyr_bol",
+    "category": "vocab",
+    "karachay": "Сабыр болугъуз!",
+    "balkar": "Сабыр болугъуз!"
+  },
+  {
+    "id": "u20_kesh_qalma",
+    "category": "vocab",
+    "karachay": "Кеч къалма!",
+    "balkar": "Кеч къалма!"
+  },
+  {
+    "id": "u20_tash_jol",
+    "category": "vocab",
+    "karachay": "Таугъа джол ачыкъды",
+    "balkar": "Таугъа жол ачыкъды"
+  },
+  {
+    "id": "u20_ertten_tur",
+    "category": "vocab",
+    "karachay": "Эрттен эртте турама",
+    "balkar": "Эрттен эртте турама"
+  },
+  {
+    "id": "u20_shay_ish",
+    "category": "vocab",
+    "karachay": "Бир аякъ чай ичейик",
+    "balkar": "Бир аякъ чай ичейик"
+  },
+  {
+    "id": "u20_soz_ber",
+    "category": "vocab",
+    "karachay": "Сёз береме",
+    "balkar": "Сёз береме"
+  },
+  {
+    "id": "u20_oyum_bar",
+    "category": "vocab",
+    "karachay": "Мени бир оюмум барды",
+    "balkar": "Мени бир оюмум барды"
+  },
+  {
+    "id": "u20_soruwum_bar",
+    "category": "vocab",
+    "karachay": "Мени сорууум барды",
+    "balkar": "Мени сорууум барды"
+  },
+  {
+    "id": "u20_qaydan_keld",
+    "category": "vocab",
+    "karachay": "Мен Тебердиден келдим",
+    "balkar": "Мен Тебердиден келдим"
+  },
+  {
+    "id": "u20_nalchik",
+    "category": "vocab",
+    "karachay": "Нальчикде джашайма",
+    "balkar": "Нальчикде жашайма"
+  },
+  {
+    "id": "u20_cherkessk",
+    "category": "vocab",
+    "karachay": "Черкесскде ишлейме",
+    "balkar": "Черкесскде ишлейме"
+  },
+  {
+    "id": "u20_telefon",
+    "category": "vocab",
+    "karachay": "телефон",
+    "balkar": "телефон"
+  },
+  {
+    "id": "u20_adres",
+    "category": "vocab",
+    "karachay": "адрес",
+    "balkar": "адрес"
+  },
+  {
+    "id": "u20_suw_ber",
+    "category": "vocab",
+    "karachay": "Бир аякъ суу беригиз, тилейме",
+    "balkar": "Бир аякъ суу беригиз, тилейме"
+  },
+  {
+    "id": "u20_qutlargha",
+    "category": "vocab",
+    "karachay": "алгъышларгъа (къутларгъа)",
+    "balkar": "алгъышларгъа (къутларгъа)"
+  },
+  {
+    "id": "u20_qutlu_bolsun",
+    "category": "vocab",
+    "karachay": "Байрамыгъыз къутлу болсун!",
+    "balkar": "Байрамыгъыз къутлу болсун!"
+  },
+  {
+    "id": "u20_tuwghan_kyun",
+    "category": "vocab",
+    "karachay": "Туугъан кюнюнг къутлу болсун!",
+    "balkar": "Туугъан кюнюнг къутлу болсун!"
+  },
+  {
+    "id": "u20_jashaw_uzun",
+    "category": "vocab",
+    "karachay": "Ёмюрюнг узун болсун!",
+    "balkar": "Ёмюрюнг узун болсун!"
+  },
+  {
+    "id": "u20_bash_salam",
+    "category": "vocab",
+    "karachay": "Юйдегиге салам айт!",
+    "balkar": "Юйдегиге салам айт!"
+  },
+  {
+    "id": "u20_tyush_kyor",
+    "category": "vocab",
+    "karachay": "Ахшы тюшле кёр!",
+    "balkar": "Ахшы тюшле кёр!"
+  },
+  {
+    "id": "u20_ertten_koryush",
+    "category": "vocab",
+    "karachay": "Тамбла кёрюшюрбюз!",
+    "balkar": "Тамбла кёрюшюрбюз!"
+  },
+  {
+    "id": "u20_yuy_qonal",
+    "category": "vocab",
+    "karachay": "Киригиз, тёрге ётугъуз!",
+    "balkar": "Киригиз, тёрге ётугъуз!"
+  },
+  {
+    "id": "u20_sura_ber",
+    "category": "vocab",
+    "karachay": "Къонакъгъа аш салыгъыз",
+    "balkar": "Къонакъгъа аш салыгъыз"
+  },
+  {
+    "id": "u21_achyuw",
+    "category": "vocab",
+    "karachay": "ачыу",
+    "balkar": "ачыу"
+  },
+  {
+    "id": "u21_syuymeklik",
+    "category": "vocab",
+    "karachay": "сюймеклик",
+    "balkar": "сюймеклик"
+  },
+  {
+    "id": "u21_qorquw",
+    "category": "vocab",
+    "karachay": "къоркъуу",
+    "balkar": "къоркъуу"
+  },
+  {
+    "id": "u21_seyir",
+    "category": "vocab",
+    "karachay": "сейир",
+    "balkar": "сейир"
+  },
+  {
+    "id": "u21_chydam",
+    "category": "vocab",
+    "karachay": "чыдам",
+    "balkar": "чыдам"
+  },
+  {
+    "id": "u21_tawkel",
+    "category": "vocab",
+    "karachay": "таукел",
+    "balkar": "таукел"
+  },
+  {
+    "id": "u21_esli",
+    "category": "vocab",
+    "karachay": "эсли",
+    "balkar": "эсли"
+  },
+  {
+    "id": "u21_jyurekli",
+    "category": "vocab",
+    "karachay": "джюрекли",
+    "balkar": "жюрекли"
+  },
+  {
+    "id": "u21_qorqaq",
+    "category": "vocab",
+    "karachay": "къоркъакъ",
+    "balkar": "къоркъакъ"
+  },
+  {
+    "id": "u21_juwash",
+    "category": "vocab",
+    "karachay": "джууаш",
+    "balkar": "жууаш"
+  },
+  {
+    "id": "u21_tyngysyz",
+    "category": "vocab",
+    "karachay": "тынгысыз",
+    "balkar": "тынгысыз"
+  },
+  {
+    "id": "u21_saq_adj",
+    "category": "vocab",
+    "karachay": "сакъ",
+    "balkar": "сакъ"
+  },
+  {
+    "id": "u21_tyozyumlyu",
+    "category": "vocab",
+    "karachay": "тёзюмлю",
+    "balkar": "тёзюмлю"
+  },
+  {
+    "id": "u21_achyq_kyollyu",
+    "category": "vocab",
+    "karachay": "ачыкъ кёллю",
+    "balkar": "ачыкъ кёллю"
+  },
+  {
+    "id": "u21_nazik",
+    "category": "vocab",
+    "karachay": "назик",
+    "balkar": "назик"
+  },
+  {
+    "id": "u21_tynch",
+    "category": "vocab",
+    "karachay": "тынч",
+    "balkar": "тынч"
+  },
+  {
+    "id": "u21_qiyin",
+    "category": "vocab",
+    "karachay": "къыйын",
+    "balkar": "къыйын"
+  },
+  {
+    "id": "u21_kerti",
+    "category": "vocab",
+    "karachay": "керти",
+    "balkar": "керти"
+  },
+  {
+    "id": "u21_yotyuryuk",
+    "category": "vocab",
+    "karachay": "ётюрюк",
+    "balkar": "ётюрюк"
+  },
+  {
+    "id": "u21_yshanchly",
+    "category": "vocab",
+    "karachay": "ышанчлы",
+    "balkar": "ышанчлы"
+  },
+  {
+    "id": "u21_jangyz",
+    "category": "vocab",
+    "karachay": "джангыз",
+    "balkar": "жангыз"
+  },
+  {
+    "id": "u21_hylachy",
+    "category": "vocab",
+    "karachay": "хыйлачы",
+    "balkar": "хыйлачы"
+  },
+  {
+    "id": "u21_jomart",
+    "category": "vocab",
+    "karachay": "джомарт",
+    "balkar": "жомарт"
+  },
+  {
+    "id": "u21_qyzghanch",
+    "category": "vocab",
+    "karachay": "къызгъанч",
+    "balkar": "къызгъанч"
+  },
+  {
+    "id": "u21_mahtanchaq",
+    "category": "vocab",
+    "karachay": "махтанчакъ",
+    "balkar": "махтанчакъ"
+  },
+  {
+    "id": "u21_erinchak",
+    "category": "vocab",
+    "karachay": "эринчек",
+    "balkar": "эринчек"
+  },
+  {
+    "id": "u21_ishcher",
+    "category": "vocab",
+    "karachay": "ишчир",
+    "balkar": "ишчир"
+  },
+  {
+    "id": "u21_aqylly",
+    "category": "vocab",
+    "karachay": "акъыллы",
+    "balkar": "акъыллы"
+  },
+  {
+    "id": "u21_angylawsuz",
+    "category": "vocab",
+    "karachay": "ангылаусуз",
+    "balkar": "ангылаусуз"
+  },
+  {
+    "id": "u21_turlü",
+    "category": "vocab",
+    "karachay": "тюрлю-тюрлю",
+    "balkar": "тюрлю-тюрлю"
+  },
+  {
+    "id": "u21_jap_jangy",
+    "category": "vocab",
+    "karachay": "джап-джангы",
+    "balkar": "жап-жангы"
+  },
+  {
+    "id": "u21_jap_jaryq",
+    "category": "vocab",
+    "karachay": "джап-джарыкъ",
+    "balkar": "жап-жарыкъ"
+  },
+  {
+    "id": "u21_sup_suwuq",
+    "category": "vocab",
+    "karachay": "суп-сууукъ",
+    "balkar": "суп-сууукъ"
+  },
+  {
+    "id": "u21_sap_sary",
+    "category": "vocab",
+    "karachay": "сап-сары",
+    "balkar": "сап-сары"
+  },
+  {
+    "id": "u21_qap_qarangy",
+    "category": "vocab",
+    "karachay": "къап-къарангы",
+    "balkar": "къап-къарангы"
+  },
+  {
+    "id": "u21_tyuppe_tyuz",
+    "category": "vocab",
+    "karachay": "тюппе-тюз",
+    "balkar": "тюппе-тюз"
+  },
+  {
+    "id": "u21_keppe_kerti",
+    "category": "vocab",
+    "karachay": "кеппе-керти",
+    "balkar": "кеппе-керти"
+  },
+  {
+    "id": "u21_bek",
+    "category": "vocab",
+    "karachay": "бек",
+    "balkar": "бек"
+  },
+  {
+    "id": "u21_tamam",
+    "category": "vocab",
+    "karachay": "тамам",
+    "balkar": "тамам"
+  },
+  {
+    "id": "u21_kyuchden",
+    "category": "vocab",
+    "karachay": "кючден",
+    "balkar": "кючден"
+  },
+  {
+    "id": "u21_enchi",
+    "category": "vocab",
+    "karachay": "энчи",
+    "balkar": "энчи"
+  },
+  {
+    "id": "u21_bircha",
+    "category": "vocab",
+    "karachay": "бирча",
+    "balkar": "бирча"
+  },
+  {
+    "id": "u21_shat_adj",
+    "category": "vocab",
+    "karachay": "шат",
+    "balkar": "шат"
+  },
+  {
+    "id": "u21_shatlyq",
+    "category": "vocab",
+    "karachay": "шатлыкъ",
+    "balkar": "шатлыкъ"
+  },
+  {
+    "id": "u21_sezim",
+    "category": "vocab",
+    "karachay": "сезим",
+    "balkar": "сезим"
+  },
+  {
+    "id": "u21_sezerge",
+    "category": "vocab",
+    "karachay": "сезерге",
+    "balkar": "сезерге"
+  },
+  {
+    "id": "u21_oylanuw",
+    "category": "vocab",
+    "karachay": "ойланыу",
+    "balkar": "ойланыу"
+  },
+  {
+    "id": "u21_taw_jurek",
+    "category": "vocab",
+    "karachay": "тау джюрек",
+    "balkar": "тау жюрек"
+  },
+  {
+    "id": "u22_syoz_tut",
+    "category": "vocab",
+    "karachay": "Сёзюнгю тут!",
+    "balkar": "Сёзюнгю тут!"
+  },
+  {
+    "id": "u22_birlik",
+    "category": "vocab",
+    "karachay": "Бирликде — тирлик",
+    "balkar": "Бирликде — тирлик"
+  },
+  {
+    "id": "u22_ana_til",
+    "category": "vocab",
+    "karachay": "Ана тил — джан азыкъ",
+    "balkar": "Ана тил — жан азыкъ"
+  },
+  {
+    "id": "u22_ish_beti",
+    "category": "vocab",
+    "karachay": "Иш — адамны бети",
+    "balkar": "Иш — адамны бети"
+  },
+  {
+    "id": "u22_kyob_kyorgen",
+    "category": "vocab",
+    "karachay": "Кёб джашагъан билмез, кёб кёрген билир",
+    "balkar": "Кёб жашагъан билмез, кёб кёрген билир"
+  },
+  {
+    "id": "u22_aqyl_baylyq",
+    "category": "vocab",
+    "karachay": "Акъыл — байлыкъдан багъалыды",
+    "balkar": "Акъыл — байлыкъдан багъалыды"
+  },
+  {
+    "id": "u22_til_achhych",
+    "category": "vocab",
+    "karachay": "Тил — джюрекни ачхычы",
+    "balkar": "Тил — жюрекни ачхычы"
+  },
+  {
+    "id": "u22_sabyr_altyn",
+    "category": "vocab",
+    "karachay": "Сабырны тюбю — сары алтын",
+    "balkar": "Сабырны тюбю — сары алтын"
+  },
+  {
+    "id": "u22_jangyz_terek",
+    "category": "vocab",
+    "karachay": "Джангыз терек чегет болмаз",
+    "balkar": "Жангыз терек чегет болмаз"
+  },
+  {
+    "id": "u22_eki_bash",
+    "category": "vocab",
+    "karachay": "Бир баш иги, эки баш андан да иги",
+    "balkar": "Бир баш иги, эки баш андан да иги"
+  },
+  {
+    "id": "u22_qonaq_bereket",
+    "category": "vocab",
+    "karachay": "Къонакъ келсе — берекет келир",
+    "balkar": "Къонакъ келсе — берекет келир"
+  },
+  {
+    "id": "u22_ahshylyq_et",
+    "category": "vocab",
+    "karachay": "Ахшылыкъ этген — ахшылыкъ табар",
+    "balkar": "Ахшылыкъ этген — ахшылыкъ табар"
+  },
+  {
+    "id": "u22_ata_jurt",
+    "category": "vocab",
+    "karachay": "Ата джурт — ана кибикди",
+    "balkar": "Ата журт — ана кибикди"
+  },
+  {
+    "id": "u22_erkinlik",
+    "category": "vocab",
+    "karachay": "Эркинлик — багъалы байлыкъды",
+    "balkar": "Эркинлик — багъалы байлыкъды"
+  },
+  {
+    "id": "u22_kyoz_jaryq",
+    "category": "vocab",
+    "karachay": "Кёзюнг джарыкъ болсун!",
+    "balkar": "Кёзюнг жарыкъ болсун!"
+  },
+  {
+    "id": "u22_jol_achyq",
+    "category": "vocab",
+    "karachay": "Джолунг ачыкъ болсун!",
+    "balkar": "Жолунг ачыкъ болсун!"
+  },
+  {
+    "id": "u22_yuy_mamyr",
+    "category": "vocab",
+    "karachay": "Юйюнгюзде мамырлыкъ болсун!",
+    "balkar": "Юйюнгюзде мамырлыкъ болсун!"
+  },
+  {
+    "id": "u22_syoz_qysqa",
+    "category": "vocab",
+    "karachay": "Сёзню къысхасы ариудю",
+    "balkar": "Сёзню къысхасы ариудю"
+  },
+  {
+    "id": "u22_teng_syna",
+    "category": "vocab",
+    "karachay": "Тенг къыйынлыкъда танылыр",
+    "balkar": "Тенг къыйынлыкъда танылыр"
+  },
+  {
+    "id": "u22_tam_tam",
+    "category": "vocab",
+    "karachay": "Тамчыдан кёл болур",
+    "balkar": "Тамчыдан кёл болур"
+  },
+  {
+    "id": "u22_ash_suw",
+    "category": "vocab",
+    "karachay": "Къуру сёзден джукъ болмаз",
+    "balkar": "Къуру сёзден жукъ болмаз"
+  },
+  {
+    "id": "u22_bash_bar",
+    "category": "vocab",
+    "karachay": "Башы ишлегенни аягъы арымаз",
+    "balkar": "Башы ишлегенни аягъы арымаз"
+  },
+  {
+    "id": "u22_ata_syoz",
+    "category": "vocab",
+    "karachay": "Ата сёзю — акъылны кёзю",
+    "balkar": "Ата сёзю — акъылны кёзю"
+  },
+  {
+    "id": "u22_ata_syoz_noun",
+    "category": "vocab",
+    "karachay": "нарт сёз",
+    "balkar": "нарт сёз"
+  },
+  {
+    "id": "u22_aytyw",
+    "category": "vocab",
+    "karachay": "айтыу",
+    "balkar": "айтыу"
+  },
+  {
+    "id": "u22_alghysh_alla",
+    "category": "vocab",
+    "karachay": "Аллах берсин!",
+    "balkar": "Аллах берсин!"
+  },
+  {
+    "id": "u22_shukur",
+    "category": "vocab",
+    "karachay": "Аллахха шукур!",
+    "balkar": "Аллахха шукур!"
+  },
+  {
+    "id": "u22_oghur_bol",
+    "category": "vocab",
+    "karachay": "Огъурлу иш болсун!",
+    "balkar": "Огъурлу иш болсун!"
+  },
+  {
+    "id": "u22_jaryq_kyun",
+    "category": "vocab",
+    "karachay": "Кюнюнг джарыкъ болсун!",
+    "balkar": "Кюнюнг жарыкъ болсун!"
+  },
+  {
+    "id": "u22_kyol_achyq",
+    "category": "vocab",
+    "karachay": "Кёлюнг хош болсун!",
+    "balkar": "Кёлюнг хош болсун!"
+  },
+  {
+    "id": "u23_nart",
+    "category": "vocab",
+    "karachay": "Нарт",
+    "balkar": "Нарт"
+  },
+  {
+    "id": "u23_nart_tawruh",
+    "category": "vocab",
+    "karachay": "нарт таурух",
+    "balkar": "нарт таурух"
+  },
+  {
+    "id": "u23_tawruh",
+    "category": "vocab",
+    "karachay": "таурух",
+    "balkar": "таурух"
+  },
+  {
+    "id": "u23_sosurqa",
+    "category": "vocab",
+    "karachay": "Сосуркъа",
+    "balkar": "Сосуркъа"
+  },
+  {
+    "id": "u23_satanay",
+    "category": "vocab",
+    "karachay": "Сатанай",
+    "balkar": "Сатанай"
+  },
+  {
+    "id": "u23_yoryuzmek",
+    "category": "vocab",
+    "karachay": "Ёрюзмек",
+    "balkar": "Ёрюзмек"
+  },
+  {
+    "id": "u23_qala",
+    "category": "vocab",
+    "karachay": "къала",
+    "balkar": "къала"
+  },
+  {
+    "id": "u23_keshene",
+    "category": "vocab",
+    "karachay": "кешене",
+    "balkar": "кешене"
+  },
+  {
+    "id": "u23_qosh",
+    "category": "vocab",
+    "karachay": "къош",
+    "balkar": "къош"
+  },
+  {
+    "id": "u23_tirmen",
+    "category": "vocab",
+    "karachay": "тирмен",
+    "balkar": "тирмен"
+  },
+  {
+    "id": "u23_tuluq",
+    "category": "vocab",
+    "karachay": "тулукъ",
+    "balkar": "тулукъ"
+  },
+  {
+    "id": "u23_tegene",
+    "category": "vocab",
+    "karachay": "тегене",
+    "balkar": "тегене"
+  },
+  {
+    "id": "u23_qama",
+    "category": "vocab",
+    "karachay": "къама",
+    "balkar": "къама"
+  },
+  {
+    "id": "u23_qylych",
+    "category": "vocab",
+    "karachay": "къылыч",
+    "balkar": "къылыч"
+  },
+  {
+    "id": "u23_qalqan",
+    "category": "vocab",
+    "karachay": "къалкъан",
+    "balkar": "къалкъан"
+  },
+  {
+    "id": "u23_sadaq",
+    "category": "vocab",
+    "karachay": "садакъ",
+    "balkar": "садакъ"
+  },
+  {
+    "id": "u23_oq",
+    "category": "vocab",
+    "karachay": "окъ",
+    "balkar": "окъ"
+  },
+  {
+    "id": "u23_bayraq",
+    "category": "vocab",
+    "karachay": "байракъ",
+    "balkar": "байракъ"
+  },
+  {
+    "id": "u23_kengesh",
+    "category": "vocab",
+    "karachay": "кенгеш",
+    "balkar": "кенгеш"
+  },
+  {
+    "id": "u23_tyore",
+    "category": "vocab",
+    "karachay": "тёре",
+    "balkar": "тёре"
+  },
+  {
+    "id": "u23_altyn",
+    "category": "vocab",
+    "karachay": "алтын",
+    "balkar": "алтын"
+  },
+  {
+    "id": "u23_kyumyush",
+    "category": "vocab",
+    "karachay": "кюмюш",
+    "balkar": "кюмюш"
+  },
+  {
+    "id": "u23_baghyr",
+    "category": "vocab",
+    "karachay": "багъыр",
+    "balkar": "багъыр"
+  },
+  {
+    "id": "u23_urchuq",
+    "category": "vocab",
+    "karachay": "урчукъ",
+    "balkar": "урчукъ"
+  },
+  {
+    "id": "u23_jabaghy",
+    "category": "vocab",
+    "karachay": "джабагъы",
+    "balkar": "жабагъы"
+  },
+  {
+    "id": "u23_qurut",
+    "category": "vocab",
+    "karachay": "къурут",
+    "balkar": "къурут"
+  },
+  {
+    "id": "u23_syuzme",
+    "category": "vocab",
+    "karachay": "сюзме",
+    "balkar": "сюзме"
+  },
+  {
+    "id": "u23_qalach",
+    "category": "vocab",
+    "karachay": "къалач",
+    "balkar": "къалач"
+  },
+  {
+    "id": "u23_oymaq",
+    "category": "vocab",
+    "karachay": "оймакъ",
+    "balkar": "оймакъ"
+  },
+  {
+    "id": "u23_awchu",
+    "category": "vocab",
+    "karachay": "аучу",
+    "balkar": "аучу"
+  },
+  {
+    "id": "u23_aw",
+    "category": "vocab",
+    "karachay": "ау",
+    "balkar": "ау"
+  },
+  {
+    "id": "u23_taw_el",
+    "category": "vocab",
+    "karachay": "тау эл",
+    "balkar": "тау эл"
+  },
+  {
+    "id": "u23_qayaly",
+    "category": "vocab",
+    "karachay": "къаялы",
+    "balkar": "къаялы"
+  },
+  {
+    "id": "u23_jigit",
+    "category": "vocab",
+    "karachay": "джигит",
+    "balkar": "жигит"
+  },
+  {
+    "id": "u23_qahraman",
+    "category": "vocab",
+    "karachay": "къахраман",
+    "balkar": "къахраман"
+  },
+  {
+    "id": "u23_batyr",
+    "category": "vocab",
+    "karachay": "батыр",
+    "balkar": "батыр"
+  },
+  {
+    "id": "u23_toqmaq",
+    "category": "vocab",
+    "karachay": "токъмакъ",
+    "balkar": "токъмакъ"
+  },
+  {
+    "id": "u23_tyoy",
+    "category": "vocab",
+    "karachay": "тёбе",
+    "balkar": "тёбе"
+  },
+  {
+    "id": "u23_kyosh",
+    "category": "vocab",
+    "karachay": "кёч",
+    "balkar": "кёч"
+  },
+  {
+    "id": "u23_iynar",
+    "category": "vocab",
+    "karachay": "ийнар",
+    "balkar": "ийнар"
+  },
+  {
+    "id": "u24_borch",
+    "category": "vocab",
+    "karachay": "борч",
+    "balkar": "борч"
+  },
+  {
+    "id": "u24_haq",
+    "category": "vocab",
+    "karachay": "хакъ",
+    "balkar": "хакъ"
+  },
+  {
+    "id": "u24_murat",
+    "category": "vocab",
+    "karachay": "мурат",
+    "balkar": "мурат"
+  },
+  {
+    "id": "u24_niyet",
+    "category": "vocab",
+    "karachay": "ниет",
+    "balkar": "ниет"
+  },
+  {
+    "id": "u24_shart",
+    "category": "vocab",
+    "karachay": "шарт",
+    "balkar": "шарт"
+  },
+  {
+    "id": "u24_misal",
+    "category": "vocab",
+    "karachay": "мисал",
+    "balkar": "мисал"
+  },
+  {
+    "id": "u24_fiker",
+    "category": "vocab",
+    "karachay": "фикир",
+    "balkar": "фикир"
+  },
+  {
+    "id": "u24_synaw",
+    "category": "vocab",
+    "karachay": "сынау",
+    "balkar": "сынау"
+  },
+  {
+    "id": "u24_yosyuw",
+    "category": "vocab",
+    "karachay": "ёсюу",
+    "balkar": "ёсюу"
+  },
+  {
+    "id": "u24_tirilik",
+    "category": "vocab",
+    "karachay": "тирилик",
+    "balkar": "тирилик"
+  },
+  {
+    "id": "u24_jengish",
+    "category": "vocab",
+    "karachay": "дженгиш",
+    "balkar": "женгиш"
+  },
+  {
+    "id": "u24_jengerge",
+    "category": "vocab",
+    "karachay": "дженгерге",
+    "balkar": "женгерге"
+  },
+  {
+    "id": "u24_urush",
+    "category": "vocab",
+    "karachay": "уруш",
+    "balkar": "уруш"
+  },
+  {
+    "id": "u24_qorquwsuzluq",
+    "category": "vocab",
+    "karachay": "къоркъуусузлукъ",
+    "balkar": "къоркъуусузлукъ"
+  },
+  {
+    "id": "u24_boshluq",
+    "category": "vocab",
+    "karachay": "бошлукъ",
+    "balkar": "бошлукъ"
+  },
+  {
+    "id": "u24_tynchlyq",
+    "category": "vocab",
+    "karachay": "тынчлыкъ",
+    "balkar": "тынчлыкъ"
+  },
+  {
+    "id": "u24_erkin",
+    "category": "vocab",
+    "karachay": "эркин",
+    "balkar": "эркин"
+  },
+  {
+    "id": "u24_bashchy",
+    "category": "vocab",
+    "karachay": "башчы",
+    "balkar": "башчы"
+  },
+  {
+    "id": "u24_bashchylyq",
+    "category": "vocab",
+    "karachay": "башчылыкъ",
+    "balkar": "башчылыкъ"
+  },
+  {
+    "id": "u24_byolme",
+    "category": "vocab",
+    "karachay": "бёлме",
+    "balkar": "бёлме"
+  },
+  {
+    "id": "u24_orta",
+    "category": "vocab",
+    "karachay": "орта",
+    "balkar": "орта"
+  },
+  {
+    "id": "u24_tyogerek",
+    "category": "vocab",
+    "karachay": "тёгерек",
+    "balkar": "тёгерек"
+  },
+  {
+    "id": "u24_buchhaq",
+    "category": "vocab",
+    "karachay": "бучхакъ",
+    "balkar": "бучхакъ"
+  },
+  {
+    "id": "u24_ahyr",
+    "category": "vocab",
+    "karachay": "ахыр",
+    "balkar": "ахыр"
+  },
+  {
+    "id": "u24_juwab",
+    "category": "vocab",
+    "karachay": "джууаб",
+    "balkar": "жууаб"
+  },
+  {
+    "id": "u24_juwably",
+    "category": "vocab",
+    "karachay": "джууаблы",
+    "balkar": "жууаблы"
+  },
+  {
+    "id": "u24_tebirew",
+    "category": "vocab",
+    "karachay": "тебиреу",
+    "balkar": "тебиреу"
+  },
+  {
+    "id": "u24_tebrerge",
+    "category": "vocab",
+    "karachay": "тебрерге",
+    "balkar": "тебрерге"
+  },
+  {
+    "id": "u24_jarashyrgha",
+    "category": "vocab",
+    "karachay": "джарашыргъа",
+    "balkar": "жарашыргъа"
+  },
+  {
+    "id": "u24_jarashdyryrgha",
+    "category": "vocab",
+    "karachay": "джарашдырыргъа",
+    "balkar": "жарашдырыргъа"
+  },
+  {
+    "id": "u24_jaqlargha",
+    "category": "vocab",
+    "karachay": "джакъларгъа",
+    "balkar": "жакъларгъа"
+  },
+  {
+    "id": "u24_baghalargha",
+    "category": "vocab",
+    "karachay": "багъаларгъа",
+    "balkar": "багъаларгъа"
+  },
+  {
+    "id": "u24_jangyrtyrgha",
+    "category": "vocab",
+    "karachay": "джангыртыргъа",
+    "balkar": "жангыртыргъа"
+  },
+  {
+    "id": "u24_kengertirge",
+    "category": "vocab",
+    "karachay": "кенгертирге",
+    "balkar": "кенгертирге"
+  },
+  {
+    "id": "u24_qayghyryrgha",
+    "category": "vocab",
+    "karachay": "къайгъырыргъа",
+    "balkar": "къайгъырыргъа"
+  },
+  {
+    "id": "u24_sugharyrgha",
+    "category": "vocab",
+    "karachay": "сугъарыргъа",
+    "balkar": "сугъарыргъа"
+  },
+  {
+    "id": "u24_teksherirge",
+    "category": "vocab",
+    "karachay": "текшерирге",
+    "balkar": "текшерирге"
+  },
+  {
+    "id": "u24_tejerge",
+    "category": "vocab",
+    "karachay": "теджерге",
+    "balkar": "тежерге"
+  },
+  {
+    "id": "u24_tohtatyrgha",
+    "category": "vocab",
+    "karachay": "тохтатыргъа",
+    "balkar": "тохтатыргъа"
+  },
+  {
+    "id": "u24_tyuzetirge",
+    "category": "vocab",
+    "karachay": "тюзетирге",
+    "balkar": "тюзетирге"
+  },
+  {
+    "id": "u24_yuleshirge",
+    "category": "vocab",
+    "karachay": "юлеширге",
+    "balkar": "юлеширге"
+  },
+  {
+    "id": "u24_baylargha",
+    "category": "vocab",
+    "karachay": "байларгъа",
+    "balkar": "байларгъа"
+  },
+  {
+    "id": "u24_checherge",
+    "category": "vocab",
+    "karachay": "чечерге",
+    "balkar": "чечерге"
+  },
+  {
+    "id": "u24_quduret",
+    "category": "vocab",
+    "karachay": "къудурет",
+    "balkar": "къудурет"
+  },
+  {
+    "id": "u24_bereketli",
+    "category": "vocab",
+    "karachay": "берекетли",
+    "balkar": "берекетли"
+  },
+  {
+    "id": "u24_jangurlu",
+    "category": "vocab",
+    "karachay": "джангурлу",
+    "balkar": "жангурлу"
+  },
+  {
+    "id": "u24_qarly",
+    "category": "vocab",
+    "karachay": "къарлы",
+    "balkar": "къарлы"
+  },
+  {
+    "id": "u24_tashly",
+    "category": "vocab",
+    "karachay": "ташлы",
+    "balkar": "ташлы"
+  },
+  {
+    "id": "u24_qumlu",
+    "category": "vocab",
+    "karachay": "къумлу",
+    "balkar": "къумлу"
+  },
+  {
+    "id": "u24_baghasyz",
+    "category": "vocab",
+    "karachay": "багъасыз",
+    "balkar": "багъасыз"
+  },
+  {
+    "id": "u24_byugyungyu",
+    "category": "vocab",
+    "karachay": "бюгюнгю",
+    "balkar": "бюгюнгю"
+  },
+  {
+    "id": "u24_erttengi",
+    "category": "vocab",
+    "karachay": "эрттенги",
+    "balkar": "эрттенги"
+  },
+  {
+    "id": "u24_shybtrdargha",
+    "category": "vocab",
+    "karachay": "шыбырдаргъа",
+    "balkar": "шыбырдаргъа"
+  },
+  {
+    "id": "u24_esgertirge",
+    "category": "vocab",
+    "karachay": "эсгертирге",
+    "balkar": "эсгертирге"
+  },
+  {
+    "id": "u24_syunargha",
+    "category": "vocab",
+    "karachay": "сынаргъа",
+    "balkar": "сынаргъа"
+  },
+  {
+    "id": "u24_unuqmazgha",
+    "category": "vocab",
+    "karachay": "унукъмазгъа",
+    "balkar": "унукъмазгъа"
+  },
+  {
+    "id": "u24_sabyrlanirgha",
+    "category": "vocab",
+    "karachay": "сабырланыргъа",
+    "balkar": "сабырланыргъа"
+  },
+  {
+    "id": "u24_tyur",
+    "category": "vocab",
+    "karachay": "тюр",
+    "balkar": "тюр"
+  },
+  {
+    "id": "u24_syz",
+    "category": "vocab",
+    "karachay": "сыз",
+    "balkar": "сыз"
+  },
+  {
+    "id": "u24_yshanch",
+    "category": "vocab",
+    "karachay": "ышанч",
+    "balkar": "ышанч"
+  },
+  {
+    "id": "u24_mahtaw",
+    "category": "vocab",
+    "karachay": "махтау",
+    "balkar": "махтау"
+  },
+  {
+    "id": "u24_qulluq",
+    "category": "vocab",
+    "karachay": "къуллукъ",
+    "balkar": "къуллукъ"
+  },
+  {
+    "id": "u24_jashlyq",
+    "category": "vocab",
+    "karachay": "джашлыкъ",
+    "balkar": "жашлыкъ"
+  },
+  {
+    "id": "u24_qartlyq",
+    "category": "vocab",
+    "karachay": "къартлыкъ",
+    "balkar": "къартлыкъ"
+  },
+  {
+    "id": "u24_kyushe",
+    "category": "vocab",
+    "karachay": "кюч",
+    "balkar": "кюч"
+  },
+  {
+    "id": "u24_kenglik",
+    "category": "vocab",
+    "karachay": "кенглик",
+    "balkar": "кенглик"
+  },
+  {
+    "id": "u24_uzunluq",
+    "category": "vocab",
+    "karachay": "узунлукъ",
+    "balkar": "узунлукъ"
+  },
+  {
+    "id": "u24_terenlik",
+    "category": "vocab",
+    "karachay": "теренлик",
+    "balkar": "теренлик"
+  },
+  {
+    "id": "u24_miyiklik",
+    "category": "vocab",
+    "karachay": "мийиклик",
+    "balkar": "мийиклик"
+  },
+  {
+    "id": "u24_jaryqlyq",
+    "category": "vocab",
+    "karachay": "джарыкълыкъ",
+    "balkar": "жарыкълыкъ"
+  },
+  {
+    "id": "u24_qarangylyq",
+    "category": "vocab",
+    "karachay": "къарангылыкъ",
+    "balkar": "къарангылыкъ"
+  },
+  {
+    "id": "u24_issilik",
+    "category": "vocab",
+    "karachay": "иссилик",
+    "balkar": "иссилик"
+  },
+  {
+    "id": "u24_suwuqluq",
+    "category": "vocab",
+    "karachay": "сууукълукъ",
+    "balkar": "сууукълукъ"
+  },
+  {
+    "id": "u24_tazalyq",
+    "category": "vocab",
+    "karachay": "тазалыкъ",
+    "balkar": "тазалыкъ"
+  },
+  {
+    "id": "u24_yogyuz_ox",
+    "category": "vocab",
+    "karachay": "тутхун",
+    "balkar": "тутхун"
+  },
+  {
+    "id": "u24_qoruwlaw",
+    "category": "vocab",
+    "karachay": "къоруулау",
+    "balkar": "къоруулау"
+  },
+  {
+    "id": "u24_qoruwlargha",
+    "category": "vocab",
+    "karachay": "къорууларгъа",
+    "balkar": "къорууларгъа"
+  },
+  {
+    "id": "u24_bilim_add",
+    "category": "vocab",
+    "karachay": "билиу",
+    "balkar": "билиу"
+  },
+  {
+    "id": "u24_anglaw",
+    "category": "vocab",
+    "karachay": "ангылау",
+    "balkar": "ангылау"
+  },
+  {
+    "id": "u24_seziw",
+    "category": "vocab",
+    "karachay": "сезиу",
+    "balkar": "сезиу"
+  },
+  {
+    "id": "u24_tuyghu",
+    "category": "vocab",
+    "karachay": "туйгъу",
+    "balkar": "туйгъу"
+  },
+  {
+    "id": "alpha_a",
+    "category": "alphabet",
+    "karachay": "ана",
+    "balkar": "ана"
+  },
+  {
+    "id": "alpha_b",
+    "category": "alphabet",
+    "karachay": "баш",
+    "balkar": "баш"
+  },
+  {
+    "id": "alpha_v",
+    "category": "alphabet",
+    "karachay": "ватан",
+    "balkar": "ватан"
+  },
+  {
+    "id": "alpha_g",
+    "category": "alphabet",
+    "karachay": "гюл",
+    "balkar": "гюл"
+  },
+  {
+    "id": "alpha_gh",
+    "category": "alphabet",
+    "karachay": "агъач",
+    "balkar": "агъач"
+  },
+  {
+    "id": "alpha_d",
+    "category": "alphabet",
+    "karachay": "дос",
+    "balkar": "дос"
+  },
+  {
+    "id": "alpha_dzh",
+    "category": "alphabet",
+    "karachay": "джол",
+    "balkar": "жол"
+  },
+  {
+    "id": "alpha_e",
+    "category": "alphabet",
+    "karachay": "ер",
+    "balkar": "ер"
+  },
+  {
+    "id": "alpha_yo",
+    "category": "alphabet",
+    "karachay": "ёзен",
+    "balkar": "ёзен"
+  },
+  {
+    "id": "alpha_zh",
+    "category": "alphabet",
+    "karachay": "джаш",
+    "balkar": "жаш"
+  },
+  {
+    "id": "alpha_z",
+    "category": "alphabet",
+    "karachay": "заман",
+    "balkar": "заман"
+  },
+  {
+    "id": "alpha_i",
+    "category": "alphabet",
+    "karachay": "иги",
+    "balkar": "иги"
+  },
+  {
+    "id": "alpha_y",
+    "category": "alphabet",
+    "karachay": "ай",
+    "balkar": "ай"
+  },
+  {
+    "id": "alpha_k",
+    "category": "alphabet",
+    "karachay": "кюн",
+    "balkar": "кюн"
+  },
+  {
+    "id": "alpha_q",
+    "category": "alphabet",
+    "karachay": "къонакъ",
+    "balkar": "къонакъ"
+  },
+  {
+    "id": "alpha_l",
+    "category": "alphabet",
+    "karachay": "ала",
+    "balkar": "ала"
+  },
+  {
+    "id": "alpha_m",
+    "category": "alphabet",
+    "karachay": "мен",
+    "balkar": "мен"
+  },
+  {
+    "id": "alpha_n",
+    "category": "alphabet",
+    "karachay": "намыс",
+    "balkar": "намыс"
+  },
+  {
+    "id": "alpha_ng",
+    "category": "alphabet",
+    "karachay": "ингир",
+    "balkar": "ингир"
+  },
+  {
+    "id": "alpha_o",
+    "category": "alphabet",
+    "karachay": "от",
+    "balkar": "от"
+  },
+  {
+    "id": "alpha_p",
+    "category": "alphabet",
+    "karachay": "кёп",
+    "balkar": "кёп"
+  },
+  {
+    "id": "alpha_r",
+    "category": "alphabet",
+    "karachay": "ариу",
+    "balkar": "ариу"
+  },
+  {
+    "id": "alpha_s",
+    "category": "alphabet",
+    "karachay": "суу",
+    "balkar": "суу"
+  },
+  {
+    "id": "alpha_t",
+    "category": "alphabet",
+    "karachay": "тау",
+    "balkar": "тау"
+  },
+  {
+    "id": "alpha_u",
+    "category": "alphabet",
+    "karachay": "улан",
+    "balkar": "улан"
+  },
+  {
+    "id": "alpha_f",
+    "category": "alphabet",
+    "karachay": "фахму",
+    "balkar": "фахму"
+  },
+  {
+    "id": "alpha_kh",
+    "category": "alphabet",
+    "karachay": "хычин",
+    "balkar": "хычин"
+  },
+  {
+    "id": "alpha_ts",
+    "category": "alphabet",
+    "karachay": "чач (малк. цац)",
+    "balkar": "чач / цац"
+  },
+  {
+    "id": "alpha_ch",
+    "category": "alphabet",
+    "karachay": "чай",
+    "balkar": "чай (малк. цай)"
+  },
+  {
+    "id": "alpha_sh",
+    "category": "alphabet",
+    "karachay": "иш",
+    "balkar": "иш"
+  },
+  {
+    "id": "alpha_shch",
+    "category": "alphabet",
+    "karachay": "щётка",
+    "balkar": "щётка"
+  },
+  {
+    "id": "alpha_hard_sign",
+    "category": "alphabet",
+    "karachay": "агъач / къар",
+    "balkar": "агъач / къар"
+  },
+  {
+    "id": "alpha_y_back",
+    "category": "alphabet",
+    "karachay": "къыш",
+    "balkar": "къыш"
+  },
+  {
+    "id": "alpha_soft_sign",
+    "category": "alphabet",
+    "karachay": "роль",
+    "balkar": "роль"
+  },
+  {
+    "id": "alpha_eh",
+    "category": "alphabet",
+    "karachay": "эки",
+    "balkar": "эки"
+  },
+  {
+    "id": "alpha_yu",
+    "category": "alphabet",
+    "karachay": "юй",
+    "balkar": "юй"
+  },
+  {
+    "id": "alpha_ya",
+    "category": "alphabet",
+    "karachay": "яшау",
+    "balkar": "жашау"
+  },
+  {
+    "id": "ac_1_s1",
+    "category": "audio_course",
+    "karachay": "Салам алейкум!",
+    "balkar": "Салам алейкум!"
+  },
+  {
+    "id": "ac_1_s2",
+    "category": "audio_course",
+    "karachay": "Эрттен ахшы болсун!",
+    "balkar": "Эрттен ахшы болсун!"
+  },
+  {
+    "id": "ac_1_s3",
+    "category": "audio_course",
+    "karachay": "Къалайса?",
+    "balkar": "Къалайса?"
+  },
+  {
+    "id": "ac_1_s4",
+    "category": "audio_course",
+    "karachay": "Къалайсыз?",
+    "balkar": "Къалайсыз?"
+  },
+  {
+    "id": "ac_1_s5",
+    "category": "audio_course",
+    "karachay": "Игиме, сау бол!",
+    "balkar": "Игиме, сау бол!"
+  },
+  {
+    "id": "ac_2_s1",
+    "category": "audio_course",
+    "karachay": "Сени атынг къалайды?",
+    "balkar": "Сени атынг къалайды?"
+  },
+  {
+    "id": "ac_2_s2",
+    "category": "audio_course",
+    "karachay": "Мени атым Асланды.",
+    "balkar": "Мени атым Асланды."
+  },
+  {
+    "id": "ac_2_s3",
+    "category": "audio_course",
+    "karachay": "Сен къайданса?",
+    "balkar": "Сен къайданса?"
+  },
+  {
+    "id": "ac_2_s4",
+    "category": "audio_course",
+    "karachay": "Сени кёргениме бек къууандым!",
+    "balkar": "Сени кёргениме бек къууандым!"
+  },
+  {
+    "id": "ac_3_s1",
+    "category": "audio_course",
+    "karachay": "Сау келигиз!",
+    "balkar": "Сау келигиз!"
+  },
+  {
+    "id": "ac_3_s2",
+    "category": "audio_course",
+    "karachay": "Аш татлы болсун!",
+    "balkar": "Аш татлы болсун!"
+  },
+  {
+    "id": "ac_3_s3",
+    "category": "audio_course",
+    "karachay": "Сау болугъуз!",
+    "balkar": "Сау болугъуз!"
+  },
+  {
+    "id": "ac_3_s4",
+    "category": "audio_course",
+    "karachay": "Халал болсун!",
+    "balkar": "Халал болсун!"
+  },
+  {
+    "id": "ac_4_s1",
+    "category": "audio_course",
+    "karachay": "Джол болсун!",
+    "balkar": "Жол болсун!"
+  },
+  {
+    "id": "ac_4_s2",
+    "category": "audio_course",
+    "karachay": "Мен бусагъат юйдеме.",
+    "balkar": "Мен шёндю юйдеме."
+  },
+  {
+    "id": "ac_4_s3",
+    "category": "audio_course",
+    "karachay": "Кесинге сакъ бол!",
+    "balkar": "Кесинге сакъ бол!"
+  },
+  {
+    "id": "proverb_cult_1_taw_adet",
+    "category": "culture",
+    "karachay": "Адет билсенг — адетге кёре, билмесенг — бетге кёре.",
+    "balkar": "Адет билсенг — адетге кёре, билмесенг — бетге кёре."
+  },
+  {
+    "id": "proverb_cult_2_qonaq",
+    "category": "culture",
+    "karachay": "Къонакъ келсе — къут келир.",
+    "balkar": "Къонакъ келсе — къут келир."
+  },
+  {
+    "id": "proverb_cult_3_elders",
+    "category": "culture",
+    "karachay": "Уллугъа сый берсенг — кесинг да сый кёрюрсе.",
+    "balkar": "Уллугъа сый берсенг — кесинг да сый кёрюрсе."
+  },
+  {
+    "id": "proverb_cult_4_family",
+    "category": "culture",
+    "karachay": "Бирлик бар джерде — тирлик барды.",
+    "balkar": "Бирлик бар жерде — тирлик барды."
+  },
+  {
+    "id": "proverb_cult_5_cuisine",
+    "category": "culture",
+    "karachay": "Аш бергеннге — алгъыш.",
+    "balkar": "Аш бергеннге — алгъыш."
+  },
+  {
+    "id": "proverb_cult_6_mingi_taw",
+    "category": "culture",
+    "karachay": "Минги Тау кибик бийик бол!",
+    "balkar": "Минги Тау кибик бийик бол!"
+  },
+  {
+    "id": "proverb_cult_7_narts",
+    "category": "culture",
+    "karachay": "Эр сёзюнде, къуш къанатында.",
+    "balkar": "Эр сёзюнде, къуш къанатында."
+  },
+  {
+    "id": "proverb_cult_8_music",
+    "category": "culture",
+    "karachay": "Джыр билмеген — джюрек билмез.",
+    "balkar": "Жыр билмеген — жюрек билмез."
+  }
+]
